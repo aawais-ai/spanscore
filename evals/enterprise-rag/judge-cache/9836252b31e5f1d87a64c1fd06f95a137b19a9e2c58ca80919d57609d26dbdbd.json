@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\n  \"claims\": 1,\n  \"unsupported\": 0,\n  \"score\": 1.0,\n  \"reasoning\": \"\"\n}"
+}

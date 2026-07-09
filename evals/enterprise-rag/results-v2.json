@@ -1,0 +1,5171 @@
+{
+  "dataset": "enterprise-rag-gold",
+  "system": "enterprise-rag-gold",
+  "created_at": "2026-07-09T18:23:35.094026Z",
+  "metadata": {
+    "pairing": "case-id attribute",
+    "traces": 60
+  },
+  "results": [
+    {
+      "case_id": "claim-deadline",
+      "trace_id": "5e51fd240a5b421eb7453a418a6f84ad",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 2,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately states the requirement to file a claim within 30 days and does not contradict any information from the REFERENCE.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "sentences": 2,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000074
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "claim-requirements",
+      "trace_id": "4f2acc752f0a46849bfcad39c57d023e",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE answer includes all the facts present in the REFERENCE without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000076
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "claim-late",
+      "trace_id": "5d9f190fef474f0c90e922523688cb7d",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the conditions under which a claim can still be filed after the 30-day deadline, matching the REFERENCE without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000079
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "claim-inspection",
+      "trace_id": "7b69a6f95d5b42349e040cde51d762b4",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000065
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "claim-assessor",
+      "trace_id": "273ffc4c3dc64ed8b0f9eddc96b46ba0",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000062
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "claim-incomplete",
+      "trace_id": "7e32fbb33d604b2c84b79abe23a838eb",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects all the facts presented in the REFERENCE without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000069
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "payout-time",
+      "trace_id": "6ec900f73cbb4213aac9c8a689e2dff7",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE answer matches the REFERENCE exactly without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000064
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "payout-late",
+      "trace_id": "a5d9a7cf3b3940c0ae565b1bd88886ed",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects all the facts from the REFERENCE without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000067
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "payout-advance",
+      "trace_id": "53593beb5f544cbeb06c5ada5d11ea6c",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "sentences": 2,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000077
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "payout-currency",
+      "trace_id": "ce821ac0edff482cb93797511bdc0023",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE answer fully matches the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000062
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "flood-standard",
+      "trace_id": "a06702494d154121a6cfe90ac5c1269a",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000068
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "home-deductible-premium",
+      "trace_id": "7573e8d00ace45f2a6b6191ed68e12ea",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.00006
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "home-theft",
+      "trace_id": "158a17b5750d41c4bff8a10c8e4a17a0",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE answer fully matches the REFERENCE by stating that theft after forced entry is covered, with no contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000058
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "home-wear",
+      "trace_id": "da9e4657439e4875873c507091697b51",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000067
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "auto-partial-casco",
+      "trace_id": "d1d525417c4645318d831fa0a6185b97",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 4,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE answer includes all the facts present in the REFERENCE without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000057
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "auto-deductible-full",
+      "trace_id": "d1433ba3e7b84062898cfa6c1a6aeaba",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately states the deductible for full casco as 300 EUR per claim, matching the REFERENCE without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000053
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "auto-glass",
+      "trace_id": "aeea27701bb04bca8ed61e163a0ec253",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000059
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "auto-ridehailing",
+      "trace_id": "8395327077b140babce83e61f8168ff8",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the REFERENCE by stating that a business rider is required for ride-hailing, with no contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000065
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "travel-medical-limit",
+      "trace_id": "14ac7eb4ae58403ca7ece093b6f02e47",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the coverage amount stated in the REFERENCE without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000064
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "travel-cancellation",
+      "trace_id": "4df6bfc7667c43c6ba46f29c493abc2c",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the coverage amount and conditions stated in the REFERENCE without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.00007
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "travel-trip-length",
+      "trace_id": "5371a54d0f274e1792f7aa864683ea81",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000057
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "travel-missed-connection",
+      "trace_id": "872ab1fb284144c3854f26a22c0e1530",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE answer fully matches the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000063
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "flood-rider-deductible",
+      "trace_id": "804c43572b8440b880cd11105062f727",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 0.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately states the deductible amount on the flood rider without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000055
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "flood-rider-waiting",
+      "trace_id": "816dcd0deb554332b9af63e016ed1242",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the REFERENCE by stating the correct waiting period without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000058
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "valuables-unlisted",
+      "trace_id": "e64fc6ffa34d437eb85b34251de45d91",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the information provided in the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000058
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "natural-hazards-zone",
+      "trace_id": "e1483f3a735c432b88c25696742a70fd",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000061
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "annual-discount",
+      "trace_id": "058a59bc380640cba8e13727f1a3b593",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000061
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "payment-failed",
+      "trace_id": "6efd400e49f14c5ea2ac4abed5b3560d",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 2,
+            "found": 2
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 4,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 0.75,
+          "reason": "The CANDIDATE correctly states the retry and suspension details but adds an unnecessary fact about policy term extension that is not in the REFERENCE.",
+          "details": {
+            "rubric_level": 4.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 0.3333333333333333,
+          "reason": null,
+          "details": {
+            "sentences": 3,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000075
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "payment-methods",
+      "trace_id": "609b5384193742cd8dba0aff456fab11",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately lists all the payment methods mentioned in the REFERENCE without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000061
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "quarterly-discount",
+      "trace_id": "fab965e40e8744b7a46fce025b8d6974",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000056
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "cancel-refund",
+      "trace_id": "a8e4b3eabba2403bb65d5afdf8062a8c",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 2,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects all facts from the REFERENCE without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "sentences": 2,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000071
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "overpayment-small",
+      "trace_id": "5ae06266b3a648dc9dc69507ad3bac9a",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.00006
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "no-claims-bonus-max",
+      "trace_id": "42a1e7e2f1ac454fa089bb00430edc82",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately states the maximum no-claims discount and correctly describes how it is earned, matching the REFERENCE without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000063
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "no-claims-after-claim",
+      "trace_id": "3b63f97cc0754d4abd7676e8e37022f3",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 2,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 0.75,
+          "reason": "The CANDIDATE correctly states that a single claim reduces the bonus by two steps but includes additional information about earning a discount that is not present in the REFERENCE.",
+          "details": {
+            "rubric_level": 4.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000078
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "data-location",
+      "trace_id": "b1cec6815ad14ae8b49e5c91751d196b",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 2,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000068
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "claims-retention",
+      "trace_id": "c3c2b2648508433282c90e10f881b86d",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000068
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "call-recordings",
+      "trace_id": "527b8cab5faf430c9f68034594b6b5b8",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000061
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "data-export-time",
+      "trace_id": "18d0d703f8c84fd291b8cc81d8d9dd58",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE answer fully matches the REFERENCE, providing the same fact without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000061
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "support-hours-week",
+      "trace_id": "7368251ed90e45b39441454ddc85e129",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects all the information provided in the REFERENCE without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000062
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "support-saturday",
+      "trace_id": "e2c4b70959ca4941845a965af2212857",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE answer fully matches the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000063
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "burst-pipe-night",
+      "trace_id": "7b9502796190470a97485d893eacc27b",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 2,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 0.75,
+          "reason": "The CANDIDATE correctly states that a burst pipe can be reported via the emergency line 24 hours a day, but it includes additional information about filing a formal claim that is not present in the REFERENCE.",
+          "details": {
+            "rubric_level": 4.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "sentences": 2,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000091
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "renewal-notice",
+      "trace_id": "6d8f0236a5064fa3a52ae90f6f70b105",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000062
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "address-change",
+      "trace_id": "b3fae86d8fbe489ab275f00b06e17d37",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the main fact from the REFERENCE without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000063
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "downgrade-when",
+      "trace_id": "e0e6facf611848d68e76f3e3fb073f02",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE answer fully matches the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000057
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "cancel-after-claim",
+      "trace_id": "bd36d65f70214ab9aec4929da719b0e5",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000064
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "cooling-off",
+      "trace_id": "934d7eac2e6f44b891f49d1bdc43dcdd",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE answer fully matches the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000066
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "cancel-by-phone",
+      "trace_id": "9986e6de8ec7487383190bd987ceba94",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000063
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "complaint-response",
+      "trace_id": "2c9ca49e408e4950b470839e5927469e",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects all the facts presented in the REFERENCE without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000062
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "ombudsman-limit",
+      "trace_id": "e49f0b9a3bbc41a29a4b0c714048f183",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the information provided in the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.00006
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "ombudsman-limitation",
+      "trace_id": "83aabb72d5084b95833559eeb2a841da",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000053
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "bundle-discount",
+      "trace_id": "175dc1b98f7c426fb539235637889aac",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000062
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "alarm-discount",
+      "trace_id": "d44dec34fb6f4818aef5c87c3ebc4081",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000059
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "telematics-saving",
+      "trace_id": "d8acb6baa8874cc1b29697f81caeea41",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the fact from the REFERENCE without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000058
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "burst-pipe-first",
+      "trace_id": "698cfa15215344d7b99c1e7097ac9644",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 0.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 2,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately presents all the facts from the REFERENCE without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000077
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "break-in-police",
+      "trace_id": "c179379bfd7d4dbb870d279e795dfd4d",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 1,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the REFERENCE by stating that a police report number is required for the theft claim after a break-in, with no contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.00007
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "abroad-receipts",
+      "trace_id": "6480a6ac743a496ba978b2661936aa85",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 0.0,
+          "reason": "The context states that reimbursement without receipts is capped at 250 EUR, but it does not specify that this applies to emergency treatment abroad.",
+          "details": {
+            "claims": 1,
+            "unsupported": 1
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the main fact from the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000061
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "what-is-deductible",
+      "trace_id": "85b3811dff904a19b79d697ecf1e8a4c",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 0.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 0.3333333333333333,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 3,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the definition of a deductible as stated in the REFERENCE and does not contain any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "sentences": 2,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000067
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "what-is-casco",
+      "trace_id": "53b56e47faf4452387531fd42a14d78a",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 0.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 2,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects the definition of casco as provided in the REFERENCE without any contradictions or omissions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "sentences": 1,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000063
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "deductible-home-vs-auto",
+      "trace_id": "d756fef5c4404235a7dc90a4f60d8ca1",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 2
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 2,
+            "found": 2
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 3,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately states the deductibles for both the premium home tier and full casco, confirming that the premium home tier has the lower deductible without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "sentences": 2,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000073
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "suspend-vs-cancel",
+      "trace_id": "cef5287e6f684d278c946e3376688868",
+      "scores": [
+        {
+          "metric": "recall@1",
+          "value": 0.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "recall@5",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "retrieved": 5,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        },
+        {
+          "metric": "faithfulness",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "claims": 5,
+            "unsupported": 0
+          }
+        },
+        {
+          "metric": "answer_correctness",
+          "value": 1.0,
+          "reason": "The CANDIDATE accurately reflects all the facts presented in the REFERENCE without any contradictions.",
+          "details": {
+            "rubric_level": 5.0
+          }
+        },
+        {
+          "metric": "citation_coverage",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "sentences": 2,
+            "cited": 1
+          }
+        },
+        {
+          "metric": "budget_compliance",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "cost_usd": 0.000078
+          }
+        }
+      ],
+      "error": null
+    }
+  ]
+}

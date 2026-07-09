@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\": 5, \"reasoning\": \"The CANDIDATE accurately states the deductible for full casco as 300 EUR per claim, matching the REFERENCE without any contradictions.\"}"
+}

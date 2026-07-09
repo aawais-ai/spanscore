@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\":3,\"reasoning\":\"The main fact about the full casco deductible being higher is correct, but the candidate incorrectly states the premium home tier deductible as 250 EUR instead of the correct 150 EUR.\"}"
+}

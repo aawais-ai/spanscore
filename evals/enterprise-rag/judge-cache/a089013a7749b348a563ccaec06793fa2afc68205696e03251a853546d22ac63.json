@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\n  \"claims\": 1,\n  \"unsupported\": 1,\n  \"score\": 0.0,\n  \"reasoning\": \"The context states that reimbursement without receipts is capped at 250 EUR, but it does not specify that this applies to emergency treatment abroad.\"\n}"
+}

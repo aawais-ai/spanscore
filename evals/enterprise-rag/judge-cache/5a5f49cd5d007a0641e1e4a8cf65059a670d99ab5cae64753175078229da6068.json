@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\n  \"claims\": 1,\n  \"unsupported\": 1,\n  \"score\": 0,\n  \"reasoning\": \"The claim about immediate cancellation of a policy if payments stop is not addressed in the provided context.\"\n}"
+}

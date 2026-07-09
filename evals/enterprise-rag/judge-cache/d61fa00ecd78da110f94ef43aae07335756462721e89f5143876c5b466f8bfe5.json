@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\":5,\"reasoning\":\"The CANDIDATE accurately states the maximum no-claims discount and correctly describes how it is earned, matching the REFERENCE without any contradictions.\"}"
+}

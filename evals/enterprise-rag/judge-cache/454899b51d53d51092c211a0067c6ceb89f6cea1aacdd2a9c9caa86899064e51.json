@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\":5,\"reasoning\":\"The CANDIDATE accurately reflects the REFERENCE by stating that ride-hailing requires a different type of coverage and is not permitted under a standard auto policy.\"}"
+}

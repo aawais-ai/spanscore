@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\": 5, \"reasoning\": \"The CANDIDATE accurately states the deductibles for both the premium home tier and full casco, confirming that the premium home tier has the lower deductible without any contradictions.\"}"
+}

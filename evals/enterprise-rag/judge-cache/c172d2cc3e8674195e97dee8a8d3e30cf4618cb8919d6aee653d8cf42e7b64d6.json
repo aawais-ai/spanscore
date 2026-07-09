@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\":4, \"reasoning\": \"The CANDIDATE correctly states that a single claim reduces the bonus by two steps but includes additional information about earning a discount that is not present in the REFERENCE.\"}"
+}

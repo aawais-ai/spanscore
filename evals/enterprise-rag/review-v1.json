@@ -1,0 +1,482 @@
+[
+ {
+  "case_id": "claim-deadline",
+  "query": "How long do I have to file a claim after an incident?",
+  "reference": "A claim must be filed within 30 days of the incident.",
+  "answer": "You must file a claim within 30 days of the incident. Claims submitted after this period are rejected unless you can demonstrate that filing earlier was impossible [claims-filing.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately states the requirement to file a claim within 30 days and does not contradict any information from the REFERENCE."
+ },
+ {
+  "case_id": "claim-requirements",
+  "query": "What information do I need to include when filing a claim?",
+  "reference": "The policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable.",
+  "answer": "The provided context does not contain information about what specific details need to be included when filing a claim.",
+  "judge_level": 1.0,
+  "judge_reason": "The CANDIDATE does not address the question and fails to provide any relevant information about filing a claim."
+ },
+ {
+  "case_id": "claim-late",
+  "query": "Can I still file a claim after the 30 day deadline?",
+  "reference": "Only if you can demonstrate that filing earlier was impossible, for example hospitalisation abroad.",
+  "answer": "Claims submitted after the 30-day deadline are rejected unless the policyholder can demonstrate that filing earlier was impossible, such as in cases of hospitalization abroad [claims-filing.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the conditions under which a claim can still be filed after the 30-day deadline without any contradictions."
+ },
+ {
+  "case_id": "claim-inspection",
+  "query": "When is an on-site inspection required for a property claim?",
+  "reference": "For property damage above 5,000 EUR an on-site inspection is mandatory.",
+  "answer": "An on-site inspection is mandatory for property damage above 5,000 EUR [claims-filing.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "claim-assessor",
+  "query": "How quickly is an assessor assigned to my claim?",
+  "reference": "An assessor is assigned within 3 business days of a complete submission.",
+  "answer": "An assessor is assigned within 3 business days of a complete submission of the claim [claims-filing.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "claim-incomplete",
+  "query": "What happens if my claim is missing documents?",
+  "reference": "Incomplete claims are put on hold and the clock stops until the missing documents arrive.",
+  "answer": "The claim will be processed until the missing documents arrive [claims-filing.md].",
+  "judge_level": 2.0,
+  "judge_reason": "The candidate touches on the topic of missing documents but incorrectly states that the claim will be processed instead of being put on hold."
+ },
+ {
+  "case_id": "payout-time",
+  "query": "When are approved claim payouts transferred?",
+  "reference": "Approved payouts are transferred within 5 business days of approval.",
+  "answer": "Approved payouts are transferred within 5 business days of approval [claims-payouts.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE answer matches the REFERENCE exactly without any contradictions or omissions."
+ },
+ {
+  "case_id": "payout-late",
+  "query": "What should I do if my claim payout has not arrived?",
+  "reference": "If a payout has not arrived after 10 business days, contact support with the claim reference.",
+  "answer": "If your claim payout has not arrived after 10 business days, you should contact support with the claim reference [claims-payouts.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects all the facts from the REFERENCE without any contradictions."
+ },
+ {
+  "case_id": "payout-advance",
+  "query": "Can I get an advance payment for urgent repairs while my claim is assessed?",
+  "reference": "Yes, an advance of up to 40 percent of the estimated damage can be requested.",
+  "answer": "Yes, you can request an advance of up to 40 percent of the estimated damage for urgent repairs while your claim is still under assessment [claims-payouts.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "payout-currency",
+  "query": "In which currency are claim payouts made?",
+  "reference": "Payouts are always made in euros.",
+  "answer": "Claim payouts are always made in euros [claims-payouts.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE answer fully matches the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "flood-standard",
+  "query": "Is flood damage covered by the standard home policy?",
+  "reference": "No. Flood damage is not in the standard policy and needs an optional flood rider.",
+  "answer": "No, flood damage is not covered by the standard home policy and requires an optional flood rider for coverage [coverage-home.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "home-deductible-premium",
+  "query": "What is the deductible on the premium tier of the home policy?",
+  "reference": "The premium tier has a 150 EUR deductible per claim.",
+  "answer": "The deductible on the premium tier of the home policy is not specified in the provided context. However, the plus tier has a 300 EUR deductible, and the basic tier has a 500 EUR deductible [coverage-home.md].",
+  "judge_level": 1.0,
+  "judge_reason": "The CANDIDATE contradicts the REFERENCE by stating that the deductible is not specified, while also providing incorrect information about other tiers."
+ },
+ {
+  "case_id": "home-theft",
+  "query": "Does the standard home policy cover theft?",
+  "reference": "Yes, theft after forced entry is covered.",
+  "answer": "Yes, the standard home policy covers theft after forced entry [coverage-home.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE answer fully matches the REFERENCE by stating that theft after forced entry is covered, with no contradictions."
+ },
+ {
+  "case_id": "home-wear",
+  "query": "Is gradual wear and tear covered by the home policy?",
+  "reference": "No, damage caused by gradual wear and tear is not covered.",
+  "answer": "No, damage caused by gradual wear and tear is not covered by the home policy [coverage-home.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "auto-partial-casco",
+  "query": "What does partial casco cover?",
+  "reference": "Partial casco covers theft, glass breakage, wildlife collisions, and storm damage.",
+  "answer": "Partial casco covers theft, glass breakage, wildlife collisions, and storm damage [coverage-auto.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE answer includes all the facts present in the REFERENCE without any contradictions."
+ },
+ {
+  "case_id": "auto-deductible-full",
+  "query": "What is the deductible for full casco?",
+  "reference": "Full casco carries a 300 EUR deductible per claim.",
+  "answer": "The deductible for full casco is 300 EUR per claim [coverage-auto.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately states the deductible for full casco as 300 EUR per claim, matching the REFERENCE without any contradictions."
+ },
+ {
+  "case_id": "auto-glass",
+  "query": "Is there a deductible for glass repairs on the auto policy?",
+  "reference": "No, glass repairs (not replacement) have no deductible.",
+  "answer": "No, glass repairs (not replacement) have no deductible on the auto policy [coverage-auto.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "auto-ridehailing",
+  "query": "Can I use my car for ride-hailing under a standard auto policy?",
+  "reference": "No, commercial use such as ride-hailing requires the business rider.",
+  "answer": "No, commercial use such as ride-hailing requires a different type of coverage and is not permitted under a standard auto policy. [coverage-auto.md]",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the REFERENCE by stating that ride-hailing requires a different type of coverage and is not permitted under a standard auto policy."
+ },
+ {
+  "case_id": "travel-medical-limit",
+  "query": "Up to what amount is emergency medical treatment abroad covered?",
+  "reference": "Emergency medical treatment abroad is covered up to 1,000,000 EUR.",
+  "answer": "Emergency medical treatment abroad is covered up to 1,000,000 EUR, including medically necessary repatriation [coverage-travel.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the coverage amount stated in the REFERENCE without any contradictions."
+ },
+ {
+  "case_id": "travel-cancellation",
+  "query": "How much trip cancellation coverage does the travel policy include?",
+  "reference": "Trip cancellation is covered up to 10,000 EUR per trip for insured reasons.",
+  "answer": "The travel policy includes trip cancellation coverage up to 10,000 EUR per trip [coverage-travel.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "travel-trip-length",
+  "query": "How long can a single trip last under the annual travel policy?",
+  "reference": "A single trip may last at most 90 days.",
+  "answer": "A single trip may last at most 90 days under the annual travel policy [coverage-travel.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "travel-missed-connection",
+  "query": "Am I compensated if I miss a connection because of a carrier delay?",
+  "reference": "Yes, missed connections due to carrier delay are compensated at up to 500 EUR.",
+  "answer": "Yes, you are compensated for missed connections due to carrier delay at up to 500 EUR [coverage-travel.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "flood-rider-deductible",
+  "query": "What is the deductible on the flood rider?",
+  "reference": "The flood rider carries its own 1,000 EUR deductible.",
+  "answer": "The deductible on the flood rider is 1,000 EUR [riders.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately states the deductible amount on the flood rider without any contradictions."
+ },
+ {
+  "case_id": "flood-rider-waiting",
+  "query": "Is there a waiting period before the flood rider covers claims?",
+  "reference": "Yes, a 6 month waiting period from purchase.",
+  "answer": "Yes, there is a 6 month waiting period from purchase before claims are possible with the flood rider [riders.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "valuables-unlisted",
+  "query": "How much coverage do unlisted valuables have?",
+  "reference": "Unlisted valuables are covered only up to 2,000 EUR in total.",
+  "answer": "Unlisted valuables are covered only up to 2,000 EUR in total [riders.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information provided in the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "natural-hazards-zone",
+  "query": "Can I buy the natural-hazards rider for a property in hazard zone 4?",
+  "reference": "No, it is not available for properties in hazard zone 4.",
+  "answer": "No, the natural-hazards rider is not available for properties in hazard zone 4 [riders.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions."
+ },
+ {
+  "case_id": "annual-discount",
+  "query": "Is there a discount for paying the premium annually?",
+  "reference": "Yes, annual payment includes a 5 percent discount versus monthly instalments.",
+  "answer": "Yes, paying the premium annually includes a 5 percent discount compared to monthly installments [billing-payments.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "payment-failed",
+  "query": "What happens if my premium payment fails?",
+  "reference": "Payment is retried after 7 days; after two failed attempts the policy is suspended until the balance is settled.",
+  "answer": "If a premium payment fails, it is retried after 7 days [billing-payments.md].",
+  "judge_level": 4.0,
+  "judge_reason": "The CANDIDATE correctly states that the payment is retried after 7 days but omits the detail about the policy being suspended after two failed attempts."
+ },
+ {
+  "case_id": "payment-methods",
+  "query": "Which payment methods are accepted for premiums?",
+  "reference": "SEPA direct debit, credit card, and bank transfer are accepted.",
+  "answer": "The accepted payment methods for premiums are SEPA direct debit, credit card, and bank transfer [billing-payments.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately lists all the payment methods mentioned in the REFERENCE without any contradictions."
+ },
+ {
+  "case_id": "quarterly-discount",
+  "query": "Do I get a discount for paying quarterly?",
+  "reference": "Yes, quarterly payment includes a 2 percent discount.",
+  "answer": "Yes, paying quarterly includes a 2 percent discount compared to monthly payments [billing-payments.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "cancel-refund",
+  "query": "Do I get money back if I cancel my policy mid-term?",
+  "reference": "Yes, the unused premium is refunded pro rata within 14 days; set-up fees are not refundable.",
+  "answer": "Yes, if you cancel your policy mid-term, the unused premium is refunded pro rata within 14 days of the cancellation taking effect. However, set-up fees are not refundable [billing-refunds.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects all facts from the REFERENCE without any contradictions."
+ },
+ {
+  "case_id": "overpayment-small",
+  "query": "What happens to overpayments of 5 EUR or less?",
+  "reference": "Amounts of 5 EUR or less are credited to the next invoice.",
+  "answer": "Amounts of 5 EUR or less are credited to the next invoice [billing-refunds.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "no-claims-bonus-max",
+  "query": "What is the maximum no-claims discount?",
+  "reference": "The no-claims discount grows 5 percent per claim-free year up to a maximum of 30 percent.",
+  "answer": "The maximum no-claims discount is 30 percent [billing-refunds.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately states the maximum no-claims discount as 30 percent, which is fully consistent with the REFERENCE."
+ },
+ {
+  "case_id": "no-claims-after-claim",
+  "query": "What happens to my no-claims bonus after a claim?",
+  "reference": "A single claim reduces the accumulated bonus by two steps.",
+  "answer": "A single claim reduces the accumulated no-claims bonus by two steps [billing-refunds.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "data-location",
+  "query": "Where is my personal data stored?",
+  "reference": "All customer data is stored in data centres within the European Union.",
+  "answer": "Your personal data is stored in data centres within the European Union. No customer data is transferred outside the EU for processing [data-protection.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "claims-retention",
+  "query": "How long are claims records kept?",
+  "reference": "Claims records are retained for 10 years after the claim is closed, then permanently deleted.",
+  "answer": "Claims records are retained for 10 years after the claim is closed, then permanently deleted [data-protection.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "call-recordings",
+  "query": "How long are call recordings kept?",
+  "reference": "Call recordings are kept for 90 days.",
+  "answer": "Call recordings are kept for 90 days [data-protection.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions."
+ },
+ {
+  "case_id": "data-export-time",
+  "query": "How long does a data export request take to fulfil?",
+  "reference": "Requests are fulfilled within 30 days as required by GDPR.",
+  "answer": "A data export request is fulfilled within 30 days as required by GDPR [data-protection.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE answer fully matches the REFERENCE, providing the same fact without any contradictions."
+ },
+ {
+  "case_id": "support-hours-week",
+  "query": "What are the support opening hours during the week?",
+  "reference": "Support is open Monday to Friday from 8:00 to 20:00.",
+  "answer": "Support is open Monday to Friday from 8:00 to 20:00 [support-contact.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects all the information provided in the REFERENCE without any contradictions."
+ },
+ {
+  "case_id": "support-saturday",
+  "query": "Is support available on Saturdays?",
+  "reference": "Yes, Saturdays from 9:00 to 14:00.",
+  "answer": "Yes, support is open on Saturdays from 9:00 to 14:00 [support-contact.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE answer fully matches the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "burst-pipe-night",
+  "query": "How can I report a burst pipe in the middle of the night?",
+  "reference": "Urgent claims like a burst pipe can be reported 24 hours a day via the emergency line.",
+  "answer": "You can report a burst pipe in the middle of the night by calling the 24-hour emergency line after shutting off the main water valve first [emergency-procedures.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately conveys that a burst pipe can be reported 24 hours a day via the emergency line and includes the additional relevant detail of shutting off the main water valve."
+ },
+ {
+  "case_id": "renewal-notice",
+  "query": "How much notice do I need to give to stop automatic renewal?",
+  "reference": "Policies renew automatically unless cancelled with 3 months notice before the renewal date.",
+  "answer": "You need to give 3 months notice before the renewal date to stop automatic renewal [policy-changes.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "address-change",
+  "query": "How soon must I report a change of address?",
+  "reference": "A change of address must be reported within 4 weeks.",
+  "answer": "A change of address must be reported within 4 weeks [policy-changes.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the main fact from the REFERENCE without any contradictions."
+ },
+ {
+  "case_id": "downgrade-when",
+  "query": "When does a tier downgrade take effect?",
+  "reference": "Downgrades take effect at the next renewal date only.",
+  "answer": "A tier downgrade takes effect at the next renewal of the policy [policy-changes.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions."
+ },
+ {
+  "case_id": "cancel-after-claim",
+  "query": "Can I cancel my policy after a settled claim?",
+  "reference": "Yes, after any settled claim both sides may cancel with 1 month notice.",
+  "answer": "Yes, both the policyholder and the insurer can cancel the policy after any settled claim, but the specific terms of cancellation would apply as outlined in the cancellation policy. [cancellation.md]",
+  "judge_level": 4.0,
+  "judge_reason": "The CANDIDATE correctly states that both parties can cancel the policy after a settled claim, but it introduces a secondary detail about specific terms of cancellation that is not present in the REFERENCE."
+ },
+ {
+  "case_id": "cooling-off",
+  "query": "Can I revoke a brand-new policy?",
+  "reference": "Yes, within 14 days of the documents arriving, with a full refund of any premium paid.",
+  "answer": "Yes, new policies can be revoked within 14 days of the documents arriving, with a full refund of any premium paid [cancellation.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects all the facts presented in the REFERENCE without any contradictions."
+ },
+ {
+  "case_id": "cancel-by-phone",
+  "query": "Can I cancel my policy with just a phone call?",
+  "reference": "No, cancellation must be in text form; a phone call alone is not sufficient.",
+  "answer": "No, cancellation must be in text form; a phone call alone is not sufficient [cancellation.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "complaint-response",
+  "query": "How quickly are complaints acknowledged and answered?",
+  "reference": "Complaints are acknowledged within 2 business days and answered in substance within 14 days.",
+  "answer": "Complaints are acknowledged within 2 business days and answered in substance within 14 days [complaints.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects all the facts presented in the REFERENCE without any contradictions."
+ },
+ {
+  "case_id": "ombudsman-limit",
+  "query": "Up to what dispute amount does the insurance ombudsman arbitrate?",
+  "reference": "The ombudsman offers free arbitration for disputes up to 100,000 EUR.",
+  "answer": "The insurance ombudsman offers free arbitration for disputes up to 100,000 EUR [complaints.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information provided in the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "ombudsman-limitation",
+  "query": "Does filing with the ombudsman affect limitation periods?",
+  "reference": "Yes, filing with the ombudsman suspends limitation periods.",
+  "answer": "Yes, filing with the ombudsman suspends limitation periods [complaints.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "bundle-discount",
+  "query": "How much is the bundle discount for holding home and auto together?",
+  "reference": "Holding home and auto policies together earns a 10 percent bundle discount on both.",
+  "answer": "The bundle discount for holding home and auto policies together is 10 percent. [discounts.md]",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "alarm-discount",
+  "query": "Does a burglar alarm reduce my home premium?",
+  "reference": "Yes, certified burglar alarms reduce the home premium by 5 percent.",
+  "answer": "Yes, certified burglar alarms reduce the home premium by 5 percent [discounts.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the information in the REFERENCE without any contradictions or omissions."
+ },
+ {
+  "case_id": "telematics-saving",
+  "query": "How much can telematics participation save on the auto premium?",
+  "reference": "Telematics participation reduces the auto premium by up to 15 percent.",
+  "answer": "Telematics participation can save up to 15 percent on the auto premium [discounts.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the fact from the REFERENCE without any contradictions."
+ },
+ {
+  "case_id": "burst-pipe-first",
+  "query": "What should I do first when a pipe bursts at home?",
+  "reference": "Shut off the main water valve first, then call the 24 hour emergency line.",
+  "answer": "You should shut off the main water valve first, then call the 24-hour emergency line [emergency-procedures.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects all the facts presented in the REFERENCE without any contradictions."
+ },
+ {
+  "case_id": "break-in-police",
+  "query": "Do I need a police report for a theft claim after a break-in?",
+  "reference": "Yes, the police report number is required for the theft claim.",
+  "answer": "Yes, a police report number is required for the theft claim after a break-in [emergency-procedures.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the REFERENCE by stating that a police report number is required for the theft claim after a break-in, with no contradictions."
+ },
+ {
+  "case_id": "abroad-receipts",
+  "query": "What if I have no receipts for emergency treatment abroad?",
+  "reference": "Reimbursement without receipts is capped at 250 EUR.",
+  "answer": "Reimbursement for emergency treatment abroad without receipts is capped at 250 EUR [emergency-procedures.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the main fact from the REFERENCE without any contradictions."
+ },
+ {
+  "case_id": "what-is-deductible",
+  "query": "What is a deductible?",
+  "reference": "The amount the policyholder bears per claim before the insurer pays.",
+  "answer": "A deductible is the amount the policyholder bears per claim before the insurer pays. It is chosen at purchase, and a higher deductible typically lowers the premium [glossary.md].",
+  "judge_level": 5.0,
+  "judge_reason": "The CANDIDATE accurately reflects the definition of a deductible as stated in the REFERENCE and does not contain any contradictions."
+ },
+ {
+  "case_id": "what-is-casco",
+  "query": "What does casco mean?",
+  "reference": "Casco is coverage of damage to the policyholder's own vehicle, as opposed to liability.",
+  "answer": "The context does not provide a definition for \"casco.\"",
+  "judge_level": 1.0,
+  "judge_reason": "The CANDIDATE does not address the question and contradicts the REFERENCE by stating that no definition is provided."
+ },
+ {
+  "case_id": "deductible-home-vs-auto",
+  "query": "Which deductible is lower: the premium home tier or full casco on the auto policy?",
+  "reference": "The premium home tier (150 EUR) is lower than full casco (300 EUR per claim).",
+  "answer": "The premium home tier has a deductible of 250 EUR per claim, while full casco on the auto policy has a deductible of 300 EUR per claim. Therefore, the premium home tier has the lower deductible [coverage-home.md].",
+  "judge_level": 3.0,
+  "judge_reason": "The main fact about the full casco deductible being higher is correct, but the candidate incorrectly states the premium home tier deductible as 250 EUR instead of the correct 150 EUR."
+ },
+ {
+  "case_id": "suspend-vs-cancel",
+  "query": "If I stop paying, is my policy cancelled immediately?",
+  "reference": "No. Payment is retried after 7 days and the policy is suspended after two failed attempts; coverage resumes once the balance is settled.",
+  "answer": "The provided context does not contain information regarding the immediate cancellation of a policy if payments stop.",
+  "judge_level": 2.0,
+  "judge_reason": "The CANDIDATE touches on the topic of payment but fails to address the main fact about the policy suspension and payment retry process."
+ }
+]

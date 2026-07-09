@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\n  \"claims\": 2,\n  \"unsupported\": 1,\n  \"score\": 0.5,\n  \"reasoning\": \"The premium home tier deductible is stated as 250 EUR, but the context indicates it is 500 EUR.\"\n}"
+}

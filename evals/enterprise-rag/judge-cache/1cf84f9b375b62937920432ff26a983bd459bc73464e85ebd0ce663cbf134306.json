@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\":5,\"reasoning\":\"The CANDIDATE accurately states the maximum no-claims discount as 30 percent, which is fully consistent with the REFERENCE.\"}"
+}

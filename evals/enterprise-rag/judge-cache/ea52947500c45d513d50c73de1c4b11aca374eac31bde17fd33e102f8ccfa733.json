@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\":1,\"reasoning\":\"The CANDIDATE contradicts the REFERENCE by stating that the deductible is not specified, while also providing incorrect information about other tiers.\"}"
+}

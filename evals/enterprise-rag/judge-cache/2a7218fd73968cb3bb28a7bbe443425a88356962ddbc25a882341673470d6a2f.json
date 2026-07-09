@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\":4,\"reasoning\":\"The CANDIDATE correctly states the retry and suspension details but adds an unnecessary fact about policy term extension that is not in the REFERENCE.\"}"
+}

@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\":2, \"reasoning\": \"The CANDIDATE touches on the topic of payment but fails to address the main fact about the policy suspension and payment retry process.\"}"
+}

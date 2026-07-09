@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\":4, \"reasoning\": \"The CANDIDATE correctly states that a burst pipe can be reported via the emergency line 24 hours a day, but it includes additional information about filing a formal claim that is not present in the REFERENCE.\"}"
+}

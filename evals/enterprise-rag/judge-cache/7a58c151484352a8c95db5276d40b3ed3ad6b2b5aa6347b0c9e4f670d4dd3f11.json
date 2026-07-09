@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\": 5, \"reasoning\": \"The CANDIDATE accurately reflects the conditions under which a claim can still be filed after the 30-day deadline without any contradictions.\"}"
+}

@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\": 5, \"reasoning\": \"The CANDIDATE accurately states the requirement to file a claim within 30 days and does not contradict any information from the REFERENCE.\"}"
+}

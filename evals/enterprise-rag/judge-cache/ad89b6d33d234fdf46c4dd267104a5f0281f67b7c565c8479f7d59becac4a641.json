@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\":4, \"reasoning\": \"The CANDIDATE correctly states that both parties can cancel the policy after a settled claim, but it introduces a secondary detail about specific terms of cancellation that is not present in the REFERENCE.\"}"
+}

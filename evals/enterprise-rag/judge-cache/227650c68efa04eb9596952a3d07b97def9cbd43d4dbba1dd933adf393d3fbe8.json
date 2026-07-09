@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\":5,\"reasoning\":\"The CANDIDATE accurately reflects the REFERENCE by stating that a police report number is required for the theft claim after a break-in, with no contradictions.\"}"
+}

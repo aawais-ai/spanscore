@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\":1,\"reasoning\":\"The CANDIDATE does not address the question and fails to provide any relevant information about filing a claim.\"}"
+}

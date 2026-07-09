@@ -1,0 +1,2702 @@
+[
+ {
+  "trace_id": "5e51fd240a5b421eb7453a418a6f84ad",
+  "span_id": "314cc56365ca481f",
+  "parent_span_id": null,
+  "name": "rag claim-deadline",
+  "start_time_unix_nano": 1783620963798012000,
+  "end_time_unix_nano": 1783620969056064000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "claim-deadline"
+  }
+ },
+ {
+  "trace_id": "5e51fd240a5b421eb7453a418a6f84ad",
+  "span_id": "9d4031d9046e4b97",
+  "parent_span_id": "314cc56365ca481f",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620967269703000,
+  "end_time_unix_nano": 1783620967269705000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "How long do I have to file a claim after an incident?",
+   "retrieval.documents": "[{\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Deadlines\\nA claim must be filed within 30 days of the incident. Claims submitted after the 30 day window are rejected unless the policyholder can demonstrate that filing earlier was impossible (for example, hospitalisation abroad).\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Assessment\\nAn assessor is assigned within 3 business days of a complete submission. For property damage above 5,000 EUR an on-site inspection is mandatory.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Timelines\\nApproved payouts are transferred within 5 business days of approval. If a payout has not arrived after 10 business days, contact support with the claim reference.\"}, {\"id\": \"data-protection.md\", \"content\": \"Data Protection \\u2014 Retention\\nClaims records are retained for 10 years after the claim is closed, then permanently deleted. Policy documents are retained for 7 years after the policy ends. Call recordings are kept for 90 days.\"}]"
+  }
+ },
+ {
+  "trace_id": "5e51fd240a5b421eb7453a418a6f84ad",
+  "span_id": "123c775919564b74",
+  "parent_span_id": "314cc56365ca481f",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620969056032000,
+  "end_time_unix_nano": 1783620969056037000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "You must file a claim within 30 days of the incident. Claims submitted after this period are rejected unless you can demonstrate that filing earlier was impossible [claims-filing.md].",
+   "gen_ai.usage.input_tokens": 354,
+   "gen_ai.usage.output_tokens": 35
+  }
+ },
+ {
+  "trace_id": "4f2acc752f0a46849bfcad39c57d023e",
+  "span_id": "a999ba32cc5c4a91",
+  "parent_span_id": null,
+  "name": "rag claim-requirements",
+  "start_time_unix_nano": 1783620963799693000,
+  "end_time_unix_nano": 1783620968486956000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "claim-requirements"
+  }
+ },
+ {
+  "trace_id": "4f2acc752f0a46849bfcad39c57d023e",
+  "span_id": "ec00ad65f1834be4",
+  "parent_span_id": "a999ba32cc5c4a91",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620967369226000,
+  "end_time_unix_nano": 1783620967369227000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "What information do I need to include when filing a claim?",
+   "retrieval.documents": "[{\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Deadlines\\nA claim must be filed within 30 days of the incident. Claims submitted after the 30 day window are rejected unless the policyholder can demonstrate that filing earlier was impossible (for example, hospitalisation abroad).\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Assessment\\nAn assessor is assigned within 3 business days of a complete submission. For property damage above 5,000 EUR an on-site inspection is mandatory.\"}, {\"id\": \"billing-refunds.md\", \"content\": \"Refunds and Overpayments \\u2014 No-claims bonus\\nEach claim-free year earns a 5 percent no-claims discount, up to a maximum of 30 percent. A single claim reduces the accumulated bonus by two steps.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Timelines\\nApproved payouts are transferred within 5 business days of approval. If a payout has not arrived after 10 business days, contact support with the claim reference.\"}]"
+  }
+ },
+ {
+  "trace_id": "4f2acc752f0a46849bfcad39c57d023e",
+  "span_id": "b183ad29900c42b5",
+  "parent_span_id": "a999ba32cc5c4a91",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620968486886000,
+  "end_time_unix_nano": 1783620968486919000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "When filing a claim, you need to include the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable [claims-filing.md].",
+   "gen_ai.usage.input_tokens": 353,
+   "gen_ai.usage.output_tokens": 38
+  }
+ },
+ {
+  "trace_id": "5d9f190fef474f0c90e922523688cb7d",
+  "span_id": "8b018af66af5447e",
+  "parent_span_id": null,
+  "name": "rag claim-late",
+  "start_time_unix_nano": 1783620963801311000,
+  "end_time_unix_nano": 1783620968554233000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "claim-late"
+  }
+ },
+ {
+  "trace_id": "5d9f190fef474f0c90e922523688cb7d",
+  "span_id": "8f4c0a1475c94134",
+  "parent_span_id": "8b018af66af5447e",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620967433322000,
+  "end_time_unix_nano": 1783620967433323000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Can I still file a claim after the 30 day deadline?",
+   "retrieval.documents": "[{\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Deadlines\\nA claim must be filed within 30 days of the incident. Claims submitted after the 30 day window are rejected unless the policyholder can demonstrate that filing earlier was impossible (for example, hospitalisation abroad).\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Partial payouts\\nFor claims still under assessment, an advance of up to 40 percent of the estimated damage can be requested for urgent repairs. The advance is settled against the final payout.\"}, {\"id\": \"support-contact.md\", \"content\": \"Contacting Support \\u2014 Emergency line\\nUrgent claims such as a burst pipe or a break-in can be reported 24 hours a day via the emergency line at +49 30 555 0199. The emergency line handles first aid for the damage; the formal claim must still be filed within the usual deadline.\"}, {\"id\": \"billing-refunds.md\", \"content\": \"Refunds and Overpayments \\u2014 No-claims bonus\\nEach claim-free year earns a 5 percent no-claims discount, up to a maximum of 30 percent. A single claim reduces the accumulated bonus by two steps.\"}]"
+  }
+ },
+ {
+  "trace_id": "5d9f190fef474f0c90e922523688cb7d",
+  "span_id": "debdbad8db0e43e5",
+  "parent_span_id": "8b018af66af5447e",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620968554222000,
+  "end_time_unix_nano": 1783620968554224000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Claims submitted after the 30-day window are rejected unless the policyholder can demonstrate that filing earlier was impossible, such as in cases of hospitalization abroad [claims-filing.md].",
+   "gen_ai.usage.input_tokens": 384,
+   "gen_ai.usage.output_tokens": 35
+  }
+ },
+ {
+  "trace_id": "7b69a6f95d5b42349e040cde51d762b4",
+  "span_id": "1c09570ef6a64944",
+  "parent_span_id": null,
+  "name": "rag claim-inspection",
+  "start_time_unix_nano": 1783620963802456000,
+  "end_time_unix_nano": 1783620968400135000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "claim-inspection"
+  }
+ },
+ {
+  "trace_id": "7b69a6f95d5b42349e040cde51d762b4",
+  "span_id": "4ae7f5662f4d450b",
+  "parent_span_id": "1c09570ef6a64944",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620967467583000,
+  "end_time_unix_nano": 1783620967467585000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "When is an on-site inspection required for a property claim?",
+   "retrieval.documents": "[{\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Assessment\\nAn assessor is assigned within 3 business days of a complete submission. For property damage above 5,000 EUR an on-site inspection is mandatory.\"}, {\"id\": \"emergency-procedures.md\", \"content\": \"Emergencies \\u2014 Break-in\\nCall the police before touching anything; the police report number is required for the theft claim. Provisional door securing is covered as an emergency mitigation cost.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Partial payouts\\nFor claims still under assessment, an advance of up to 40 percent of the estimated damage can be requested for urgent repairs. The advance is settled against the final payout.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Deadlines\\nA claim must be filed within 30 days of the incident. Claims submitted after the 30 day window are rejected unless the policyholder can demonstrate that filing earlier was impossible (for example, hospitalisation abroad).\"}]"
+  }
+ },
+ {
+  "trace_id": "7b69a6f95d5b42349e040cde51d762b4",
+  "span_id": "418e7207e1a343e6",
+  "parent_span_id": "1c09570ef6a64944",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620968400101000,
+  "end_time_unix_nano": 1783620968400106000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "An on-site inspection is mandatory for property damage above 5,000 EUR [claims-filing.md].",
+   "gen_ai.usage.input_tokens": 349,
+   "gen_ai.usage.output_tokens": 21
+  }
+ },
+ {
+  "trace_id": "273ffc4c3dc64ed8b0f9eddc96b46ba0",
+  "span_id": "bf321a98377c4e0f",
+  "parent_span_id": null,
+  "name": "rag claim-assessor",
+  "start_time_unix_nano": 1783620963803585000,
+  "end_time_unix_nano": 1783620967307663000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "claim-assessor"
+  }
+ },
+ {
+  "trace_id": "273ffc4c3dc64ed8b0f9eddc96b46ba0",
+  "span_id": "74ce06c2a84a4bd5",
+  "parent_span_id": "bf321a98377c4e0f",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620966380943000,
+  "end_time_unix_nano": 1783620966380944000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "How quickly is an assessor assigned to my claim?",
+   "retrieval.documents": "[{\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Assessment\\nAn assessor is assigned within 3 business days of a complete submission. For property damage above 5,000 EUR an on-site inspection is mandatory.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Partial payouts\\nFor claims still under assessment, an advance of up to 40 percent of the estimated damage can be requested for urgent repairs. The advance is settled against the final payout.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}, {\"id\": \"emergency-procedures.md\", \"content\": \"Emergencies \\u2014 Break-in\\nCall the police before touching anything; the police report number is required for the theft claim. Provisional door securing is covered as an emergency mitigation cost.\"}, {\"id\": \"complaints.md\", \"content\": \"Complaints \\u2014 Internal process\\nComplaints are acknowledged within 2 business days and answered in substance within 14 days. Escalation to the complaints office is possible if the first answer is unsatisfactory.\"}]"
+  }
+ },
+ {
+  "trace_id": "273ffc4c3dc64ed8b0f9eddc96b46ba0",
+  "span_id": "301a93c882bc4267",
+  "parent_span_id": "bf321a98377c4e0f",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620967307653000,
+  "end_time_unix_nano": 1783620967307655000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "An assessor is assigned within 3 business days of a complete submission [claims-filing.md].",
+   "gen_ai.usage.input_tokens": 338,
+   "gen_ai.usage.output_tokens": 19
+  }
+ },
+ {
+  "trace_id": "7e32fbb33d604b2c84b79abe23a838eb",
+  "span_id": "ce0c54ff3ac14bfd",
+  "parent_span_id": null,
+  "name": "rag claim-incomplete",
+  "start_time_unix_nano": 1783620963804404000,
+  "end_time_unix_nano": 1783620968421152000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "claim-incomplete"
+  }
+ },
+ {
+  "trace_id": "7e32fbb33d604b2c84b79abe23a838eb",
+  "span_id": "1e2721dcb6674642",
+  "parent_span_id": "ce0c54ff3ac14bfd",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620967401285000,
+  "end_time_unix_nano": 1783620967401287000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "What happens if my claim is missing documents?",
+   "retrieval.documents": "[{\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}, {\"id\": \"data-protection.md\", \"content\": \"Data Protection \\u2014 Retention\\nClaims records are retained for 10 years after the claim is closed, then permanently deleted. Policy documents are retained for 7 years after the policy ends. Call recordings are kept for 90 days.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Timelines\\nApproved payouts are transferred within 5 business days of approval. If a payout has not arrived after 10 business days, contact support with the claim reference.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Assessment\\nAn assessor is assigned within 3 business days of a complete submission. For property damage above 5,000 EUR an on-site inspection is mandatory.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Partial payouts\\nFor claims still under assessment, an advance of up to 40 percent of the estimated damage can be requested for urgent repairs. The advance is settled against the final payout.\"}]"
+  }
+ },
+ {
+  "trace_id": "7e32fbb33d604b2c84b79abe23a838eb",
+  "span_id": "02535653fa8f48ab",
+  "parent_span_id": "ce0c54ff3ac14bfd",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620968421124000,
+  "end_time_unix_nano": 1783620968421128000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "If your claim is missing documents, it will be put on hold, and the clock stops until the missing documents arrive [claims-filing.md].",
+   "gen_ai.usage.input_tokens": 344,
+   "gen_ai.usage.output_tokens": 29
+  }
+ },
+ {
+  "trace_id": "6ec900f73cbb4213aac9c8a689e2dff7",
+  "span_id": "9719ab1731504f49",
+  "parent_span_id": null,
+  "name": "rag payout-time",
+  "start_time_unix_nano": 1783620963805184000,
+  "end_time_unix_nano": 1783620968346264000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "payout-time"
+  }
+ },
+ {
+  "trace_id": "6ec900f73cbb4213aac9c8a689e2dff7",
+  "span_id": "dfbb6be669b24359",
+  "parent_span_id": "9719ab1731504f49",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620967337828000,
+  "end_time_unix_nano": 1783620967337829000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "When are approved claim payouts transferred?",
+   "retrieval.documents": "[{\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Timelines\\nApproved payouts are transferred within 5 business days of approval. If a payout has not arrived after 10 business days, contact support with the claim reference.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Method and currency\\nPayouts go to the IBAN on file and are always made in euros. Payouts to non-EU accounts may incur correspondent bank fees which are deducted from the payout amount.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Partial payouts\\nFor claims still under assessment, an advance of up to 40 percent of the estimated damage can be requested for urgent repairs. The advance is settled against the final payout.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Deadlines\\nA claim must be filed within 30 days of the incident. Claims submitted after the 30 day window are rejected unless the policyholder can demonstrate that filing earlier was impossible (for example, hospitalisation abroad).\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}]"
+  }
+ },
+ {
+  "trace_id": "6ec900f73cbb4213aac9c8a689e2dff7",
+  "span_id": "fe9727dd82a347f4",
+  "parent_span_id": "9719ab1731504f49",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620968346222000,
+  "end_time_unix_nano": 1783620968346228000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Approved payouts are transferred within 5 business days of approval [claims-payouts.md].",
+   "gen_ai.usage.input_tokens": 358,
+   "gen_ai.usage.output_tokens": 18
+  }
+ },
+ {
+  "trace_id": "a5d9a7cf3b3940c0ae565b1bd88886ed",
+  "span_id": "7b0373c5e40e49e3",
+  "parent_span_id": null,
+  "name": "rag payout-late",
+  "start_time_unix_nano": 1783620963805945000,
+  "end_time_unix_nano": 1783620968348921000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "payout-late"
+  }
+ },
+ {
+  "trace_id": "a5d9a7cf3b3940c0ae565b1bd88886ed",
+  "span_id": "2725ec28f8304638",
+  "parent_span_id": "7b0373c5e40e49e3",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620967304597000,
+  "end_time_unix_nano": 1783620967304598000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "What should I do if my claim payout has not arrived?",
+   "retrieval.documents": "[{\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Timelines\\nApproved payouts are transferred within 5 business days of approval. If a payout has not arrived after 10 business days, contact support with the claim reference.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Partial payouts\\nFor claims still under assessment, an advance of up to 40 percent of the estimated damage can be requested for urgent repairs. The advance is settled against the final payout.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Method and currency\\nPayouts go to the IBAN on file and are always made in euros. Payouts to non-EU accounts may incur correspondent bank fees which are deducted from the payout amount.\"}, {\"id\": \"billing-payments.md\", \"content\": \"Billing and Payments \\u2014 Failed payments\\nIf a payment fails it is retried after 7 days. After two failed attempts the policy is suspended; coverage resumes once the outstanding balance is settled. Suspension does not extend the policy term.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Deadlines\\nA claim must be filed within 30 days of the incident. Claims submitted after the 30 day window are rejected unless the policyholder can demonstrate that filing earlier was impossible (for example, hospitalisation abroad).\"}]"
+  }
+ },
+ {
+  "trace_id": "a5d9a7cf3b3940c0ae565b1bd88886ed",
+  "span_id": "29d956336e494824",
+  "parent_span_id": "7b0373c5e40e49e3",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620968348904000,
+  "end_time_unix_nano": 1783620968348906000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "If your claim payout has not arrived after 10 business days, you should contact support with the claim reference [claims-payouts.md].",
+   "gen_ai.usage.input_tokens": 334,
+   "gen_ai.usage.output_tokens": 28
+  }
+ },
+ {
+  "trace_id": "53593beb5f544cbeb06c5ada5d11ea6c",
+  "span_id": "195e58dfdd2c4fce",
+  "parent_span_id": null,
+  "name": "rag payout-advance",
+  "start_time_unix_nano": 1783620967434456000,
+  "end_time_unix_nano": 1783620969012024000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "payout-advance"
+  }
+ },
+ {
+  "trace_id": "53593beb5f544cbeb06c5ada5d11ea6c",
+  "span_id": "8d14c6caaf794675",
+  "parent_span_id": "195e58dfdd2c4fce",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620967669312000,
+  "end_time_unix_nano": 1783620967669313000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Can I get an advance payment for urgent repairs while my claim is assessed?",
+   "retrieval.documents": "[{\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Partial payouts\\nFor claims still under assessment, an advance of up to 40 percent of the estimated damage can be requested for urgent repairs. The advance is settled against the final payout.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Assessment\\nAn assessor is assigned within 3 business days of a complete submission. For property damage above 5,000 EUR an on-site inspection is mandatory.\"}, {\"id\": \"support-contact.md\", \"content\": \"Contacting Support \\u2014 Emergency line\\nUrgent claims such as a burst pipe or a break-in can be reported 24 hours a day via the emergency line at +49 30 555 0199. The emergency line handles first aid for the damage; the formal claim must still be filed within the usual deadline.\"}, {\"id\": \"emergency-procedures.md\", \"content\": \"Emergencies \\u2014 Break-in\\nCall the police before touching anything; the police report number is required for the theft claim. Provisional door securing is covered as an emergency mitigation cost.\"}, {\"id\": \"emergency-procedures.md\", \"content\": \"Emergencies \\u2014 Water damage\\nFor a burst pipe: shut off the main water valve first, then call the 24 hour emergency line. Emergency mitigation costs (a plumber stopping the leak) are covered even before the claim is formally assessed.\"}]"
+  }
+ },
+ {
+  "trace_id": "53593beb5f544cbeb06c5ada5d11ea6c",
+  "span_id": "a55a1da227ab432a",
+  "parent_span_id": "195e58dfdd2c4fce",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620969011994000,
+  "end_time_unix_nano": 1783620969011998000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Yes, you can request an advance of up to 40 percent of the estimated damage for urgent repairs while your claim is still under assessment. This advance is settled against the final payout [claims-payouts.md].",
+   "gen_ai.usage.input_tokens": 341,
+   "gen_ai.usage.output_tokens": 43
+  }
+ },
+ {
+  "trace_id": "ce821ac0edff482cb93797511bdc0023",
+  "span_id": "3eea8589b8174235",
+  "parent_span_id": null,
+  "name": "rag payout-currency",
+  "start_time_unix_nano": 1783620968347154000,
+  "end_time_unix_nano": 1783620969334043000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "payout-currency"
+  }
+ },
+ {
+  "trace_id": "ce821ac0edff482cb93797511bdc0023",
+  "span_id": "9498a5d3c43145dd",
+  "parent_span_id": "3eea8589b8174235",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620968589487000,
+  "end_time_unix_nano": 1783620968589489000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "In which currency are claim payouts made?",
+   "retrieval.documents": "[{\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Method and currency\\nPayouts go to the IBAN on file and are always made in euros. Payouts to non-EU accounts may incur correspondent bank fees which are deducted from the payout amount.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Timelines\\nApproved payouts are transferred within 5 business days of approval. If a payout has not arrived after 10 business days, contact support with the claim reference.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Partial payouts\\nFor claims still under assessment, an advance of up to 40 percent of the estimated damage can be requested for urgent repairs. The advance is settled against the final payout.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Deadlines\\nA claim must be filed within 30 days of the incident. Claims submitted after the 30 day window are rejected unless the policyholder can demonstrate that filing earlier was impossible (for example, hospitalisation abroad).\"}]"
+  }
+ },
+ {
+  "trace_id": "ce821ac0edff482cb93797511bdc0023",
+  "span_id": "502312bc711349b3",
+  "parent_span_id": "3eea8589b8174235",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620969334029000,
+  "end_time_unix_nano": 1783620969334031000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Claim payouts are always made in euros [claims-payouts.md].",
+   "gen_ai.usage.input_tokens": 359,
+   "gen_ai.usage.output_tokens": 14
+  }
+ },
+ {
+  "trace_id": "a06702494d154121a6cfe90ac5c1269a",
+  "span_id": "a18bef18aaa1413c",
+  "parent_span_id": null,
+  "name": "rag flood-standard",
+  "start_time_unix_nano": 1783620968349103000,
+  "end_time_unix_nano": 1783620969365120000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "flood-standard"
+  }
+ },
+ {
+  "trace_id": "a06702494d154121a6cfe90ac5c1269a",
+  "span_id": "17c4117398954220",
+  "parent_span_id": "a18bef18aaa1413c",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620968551807000,
+  "end_time_unix_nano": 1783620968551809000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Is flood damage covered by the standard home policy?",
+   "retrieval.documents": "[{\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is not covered\\nFlood damage is not in the standard policy and needs an optional flood rider. Earthquake damage likewise requires the natural-hazards rider. Damage caused intentionally by a member of the household is always excluded.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is covered\\nThe standard home policy covers fire, storm, hail, burst pipes, theft after forced entry, and vandalism. Damage caused by gradual wear and tear is not covered.\"}, {\"id\": \"riders.md\", \"content\": \"Optional Riders \\u2014 Flood rider\\nThe flood rider extends the home policy to river flooding and surface-water flooding. It carries its own 1,000 EUR deductible and a 6 month waiting period from purchase before claims are possible.\"}, {\"id\": \"emergency-procedures.md\", \"content\": \"Emergencies \\u2014 Water damage\\nFor a burst pipe: shut off the main water valve first, then call the 24 hour emergency line. Emergency mitigation costs (a plumber stopping the leak) are covered even before the claim is formally assessed.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}]"
+  }
+ },
+ {
+  "trace_id": "a06702494d154121a6cfe90ac5c1269a",
+  "span_id": "07ef8edb023f40d2",
+  "parent_span_id": "a18bef18aaa1413c",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620969365104000,
+  "end_time_unix_nano": 1783620969365107000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "No, flood damage is not covered by the standard home policy and requires an optional flood rider [coverage-home.md].",
+   "gen_ai.usage.input_tokens": 363,
+   "gen_ai.usage.output_tokens": 23
+  }
+ },
+ {
+  "trace_id": "7573e8d00ace45f2a6b6191ed68e12ea",
+  "span_id": "665f8e96a50a4ed3",
+  "parent_span_id": null,
+  "name": "rag home-deductible-premium",
+  "start_time_unix_nano": 1783620968400312000,
+  "end_time_unix_nano": 1783620969691706000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "home-deductible-premium"
+  }
+ },
+ {
+  "trace_id": "7573e8d00ace45f2a6b6191ed68e12ea",
+  "span_id": "e5e1d68bb3964f49",
+  "parent_span_id": "665f8e96a50a4ed3",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620968714765000,
+  "end_time_unix_nano": 1783620968714767000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "What is the deductible on the premium tier of the home policy?",
+   "retrieval.documents": "[{\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 Deductibles\\nThe basic tier has a 500 EUR deductible per claim. The plus tier has a 300 EUR deductible. The premium tier has a 150 EUR deductible per claim.\"}, {\"id\": \"glossary.md\", \"content\": \"Glossary \\u2014 Deductible\\nThe amount the policyholder bears per claim before the insurer pays. Chosen at purchase; a higher deductible lowers the premium.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is covered\\nThe standard home policy covers fire, storm, hail, burst pipes, theft after forced entry, and vandalism. Damage caused by gradual wear and tear is not covered.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is not covered\\nFlood damage is not in the standard policy and needs an optional flood rider. Earthquake damage likewise requires the natural-hazards rider. Damage caused intentionally by a member of the household is always excluded.\"}, {\"id\": \"discounts.md\", \"content\": \"Discounts and Bundles \\u2014 Bundling\\nHolding home and auto policies together earns a 10 percent bundle discount on both. Adding travel insurance to an existing bundle adds a further 5 percent on the travel premium only.\"}]"
+  }
+ },
+ {
+  "trace_id": "7573e8d00ace45f2a6b6191ed68e12ea",
+  "span_id": "58e522c00ece482f",
+  "parent_span_id": "665f8e96a50a4ed3",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620969691695000,
+  "end_time_unix_nano": 1783620969691697000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "The deductible on the premium tier of the home policy is 150 EUR per claim [coverage-home.md].",
+   "gen_ai.usage.input_tokens": 313,
+   "gen_ai.usage.output_tokens": 21
+  }
+ },
+ {
+  "trace_id": "158a17b5750d41c4bff8a10c8e4a17a0",
+  "span_id": "ab5355cd5ba64d1f",
+  "parent_span_id": null,
+  "name": "rag home-theft",
+  "start_time_unix_nano": 1783620968421255000,
+  "end_time_unix_nano": 1783620969394951000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "home-theft"
+  }
+ },
+ {
+  "trace_id": "158a17b5750d41c4bff8a10c8e4a17a0",
+  "span_id": "9c429bcfbb9d4613",
+  "parent_span_id": "ab5355cd5ba64d1f",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620968679135000,
+  "end_time_unix_nano": 1783620968679136000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Does the standard home policy cover theft?",
+   "retrieval.documents": "[{\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is covered\\nThe standard home policy covers fire, storm, hail, burst pipes, theft after forced entry, and vandalism. Damage caused by gradual wear and tear is not covered.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is not covered\\nFlood damage is not in the standard policy and needs an optional flood rider. Earthquake damage likewise requires the natural-hazards rider. Damage caused intentionally by a member of the household is always excluded.\"}, {\"id\": \"emergency-procedures.md\", \"content\": \"Emergencies \\u2014 Break-in\\nCall the police before touching anything; the police report number is required for the theft claim. Provisional door securing is covered as an emergency mitigation cost.\"}, {\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Liability and casco\\nThird-party liability is mandatory and unlimited for personal injury. Partial casco covers theft, glass breakage, wildlife collisions, and storm damage. Full casco adds own-fault accident damage and vandalism.\"}, {\"id\": \"riders.md\", \"content\": \"Optional Riders \\u2014 Flood rider\\nThe flood rider extends the home policy to river flooding and surface-water flooding. It carries its own 1,000 EUR deductible and a 6 month waiting period from purchase before claims are possible.\"}]"
+  }
+ },
+ {
+  "trace_id": "158a17b5750d41c4bff8a10c8e4a17a0",
+  "span_id": "3b3b3900ef794303",
+  "parent_span_id": "ab5355cd5ba64d1f",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620969394927000,
+  "end_time_unix_nano": 1783620969394931000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Yes, the standard home policy covers theft after forced entry [coverage-home.md].",
+   "gen_ai.usage.input_tokens": 320,
+   "gen_ai.usage.output_tokens": 16
+  }
+ },
+ {
+  "trace_id": "da9e4657439e4875873c507091697b51",
+  "span_id": "800c515802714dfe",
+  "parent_span_id": null,
+  "name": "rag home-wear",
+  "start_time_unix_nano": 1783620968487080000,
+  "end_time_unix_nano": 1783620969539607000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "home-wear"
+  }
+ },
+ {
+  "trace_id": "da9e4657439e4875873c507091697b51",
+  "span_id": "e0c6521b5f7a4928",
+  "parent_span_id": "800c515802714dfe",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620968750016000,
+  "end_time_unix_nano": 1783620968750018000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Is gradual wear and tear covered by the home policy?",
+   "retrieval.documents": "[{\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is covered\\nThe standard home policy covers fire, storm, hail, burst pipes, theft after forced entry, and vandalism. Damage caused by gradual wear and tear is not covered.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is not covered\\nFlood damage is not in the standard policy and needs an optional flood rider. Earthquake damage likewise requires the natural-hazards rider. Damage caused intentionally by a member of the household is always excluded.\"}, {\"id\": \"riders.md\", \"content\": \"Optional Riders \\u2014 Flood rider\\nThe flood rider extends the home policy to river flooding and surface-water flooding. It carries its own 1,000 EUR deductible and a 6 month waiting period from purchase before claims are possible.\"}, {\"id\": \"policy-changes.md\", \"content\": \"Policy Changes and Renewal \\u2014 Address and vehicle changes\\nA change of address must be reported within 4 weeks; it may change the premium for home and auto policies. A vehicle change requires a new insurance certificate before the vehicle may be driven.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}]"
+  }
+ },
+ {
+  "trace_id": "da9e4657439e4875873c507091697b51",
+  "span_id": "3cbcd1dc05f1465c",
+  "parent_span_id": "800c515802714dfe",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620969539599000,
+  "end_time_unix_nano": 1783620969539601000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "No, damage caused by gradual wear and tear is not covered by the home policy [coverage-home.md].",
+   "gen_ai.usage.input_tokens": 362,
+   "gen_ai.usage.output_tokens": 21
+  }
+ },
+ {
+  "trace_id": "d1d525417c4645318d831fa0a6185b97",
+  "span_id": "ddea96184c624e79",
+  "parent_span_id": null,
+  "name": "rag auto-partial-casco",
+  "start_time_unix_nano": 1783620968590540000,
+  "end_time_unix_nano": 1783620969692154000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "auto-partial-casco"
+  }
+ },
+ {
+  "trace_id": "d1d525417c4645318d831fa0a6185b97",
+  "span_id": "65423893f4cb4629",
+  "parent_span_id": "ddea96184c624e79",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620968811586000,
+  "end_time_unix_nano": 1783620968811588000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "What does partial casco cover?",
+   "retrieval.documents": "[{\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Deductibles\\nPartial casco carries a 150 EUR deductible; full casco carries a 300 EUR deductible per claim. Glass repairs (not replacement) have no deductible.\"}, {\"id\": \"glossary.md\", \"content\": \"Glossary \\u2014 Casco\\nCoverage of damage to the policyholder's own vehicle, as opposed to liability, which covers damage the policyholder causes to others.\"}, {\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Liability and casco\\nThird-party liability is mandatory and unlimited for personal injury. Partial casco covers theft, glass breakage, wildlife collisions, and storm damage. Full casco adds own-fault accident damage and vandalism.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Partial payouts\\nFor claims still under assessment, an advance of up to 40 percent of the estimated damage can be requested for urgent repairs. The advance is settled against the final payout.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is covered\\nThe standard home policy covers fire, storm, hail, burst pipes, theft after forced entry, and vandalism. Damage caused by gradual wear and tear is not covered.\"}]"
+  }
+ },
+ {
+  "trace_id": "d1d525417c4645318d831fa0a6185b97",
+  "span_id": "9091bc8cbe39451b",
+  "parent_span_id": "ddea96184c624e79",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620969692145000,
+  "end_time_unix_nano": 1783620969692147000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Partial casco covers theft, glass breakage, wildlife collisions, and storm damage [coverage-auto.md].",
+   "gen_ai.usage.input_tokens": 301,
+   "gen_ai.usage.output_tokens": 20
+  }
+ },
+ {
+  "trace_id": "d1433ba3e7b84062898cfa6c1a6aeaba",
+  "span_id": "40285bf5ffa54e20",
+  "parent_span_id": null,
+  "name": "rag auto-deductible-full",
+  "start_time_unix_nano": 1783620969012114000,
+  "end_time_unix_nano": 1783620970216016000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "auto-deductible-full"
+  }
+ },
+ {
+  "trace_id": "d1433ba3e7b84062898cfa6c1a6aeaba",
+  "span_id": "82853c7d18fe4070",
+  "parent_span_id": "40285bf5ffa54e20",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620969225757000,
+  "end_time_unix_nano": 1783620969225759000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "What is the deductible for full casco?",
+   "retrieval.documents": "[{\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Deductibles\\nPartial casco carries a 150 EUR deductible; full casco carries a 300 EUR deductible per claim. Glass repairs (not replacement) have no deductible.\"}, {\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Liability and casco\\nThird-party liability is mandatory and unlimited for personal injury. Partial casco covers theft, glass breakage, wildlife collisions, and storm damage. Full casco adds own-fault accident damage and vandalism.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 Deductibles\\nThe basic tier has a 500 EUR deductible per claim. The plus tier has a 300 EUR deductible. The premium tier has a 150 EUR deductible per claim.\"}, {\"id\": \"glossary.md\", \"content\": \"Glossary \\u2014 Casco\\nCoverage of damage to the policyholder's own vehicle, as opposed to liability, which covers damage the policyholder causes to others.\"}, {\"id\": \"glossary.md\", \"content\": \"Glossary \\u2014 Deductible\\nThe amount the policyholder bears per claim before the insurer pays. Chosen at purchase; a higher deductible lowers the premium.\"}]"
+  }
+ },
+ {
+  "trace_id": "d1433ba3e7b84062898cfa6c1a6aeaba",
+  "span_id": "200ecc4b2a3f4ac8",
+  "parent_span_id": "40285bf5ffa54e20",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620970215982000,
+  "end_time_unix_nano": 1783620970215987000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "The deductible for full casco is 300 EUR per claim [coverage-auto.md].",
+   "gen_ai.usage.input_tokens": 292,
+   "gen_ai.usage.output_tokens": 16
+  }
+ },
+ {
+  "trace_id": "aeea27701bb04bca8ed61e163a0ec253",
+  "span_id": "28df180dfac14c13",
+  "parent_span_id": null,
+  "name": "rag auto-glass",
+  "start_time_unix_nano": 1783620969056157000,
+  "end_time_unix_nano": 1783620970106091000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "auto-glass"
+  }
+ },
+ {
+  "trace_id": "aeea27701bb04bca8ed61e163a0ec253",
+  "span_id": "c029c9c3eca74fc0",
+  "parent_span_id": "28df180dfac14c13",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620969264645000,
+  "end_time_unix_nano": 1783620969264646000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Is there a deductible for glass repairs on the auto policy?",
+   "retrieval.documents": "[{\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Deductibles\\nPartial casco carries a 150 EUR deductible; full casco carries a 300 EUR deductible per claim. Glass repairs (not replacement) have no deductible.\"}, {\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Liability and casco\\nThird-party liability is mandatory and unlimited for personal injury. Partial casco covers theft, glass breakage, wildlife collisions, and storm damage. Full casco adds own-fault accident damage and vandalism.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 Deductibles\\nThe basic tier has a 500 EUR deductible per claim. The plus tier has a 300 EUR deductible. The premium tier has a 150 EUR deductible per claim.\"}, {\"id\": \"glossary.md\", \"content\": \"Glossary \\u2014 Deductible\\nThe amount the policyholder bears per claim before the insurer pays. Chosen at purchase; a higher deductible lowers the premium.\"}, {\"id\": \"discounts.md\", \"content\": \"Discounts and Bundles \\u2014 Bundling\\nHolding home and auto policies together earns a 10 percent bundle discount on both. Adding travel insurance to an existing bundle adds a further 5 percent on the travel premium only.\"}]"
+  }
+ },
+ {
+  "trace_id": "aeea27701bb04bca8ed61e163a0ec253",
+  "span_id": "53b13216a3404b57",
+  "parent_span_id": "28df180dfac14c13",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620970106072000,
+  "end_time_unix_nano": 1783620970106075000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "No, there is no deductible for glass repairs (not replacement) on the auto policy [coverage-auto.md].",
+   "gen_ai.usage.input_tokens": 306,
+   "gen_ai.usage.output_tokens": 22
+  }
+ },
+ {
+  "trace_id": "8395327077b140babce83e61f8168ff8",
+  "span_id": "a4632ce772104328",
+  "parent_span_id": null,
+  "name": "rag auto-ridehailing",
+  "start_time_unix_nano": 1783620969334113000,
+  "end_time_unix_nano": 1783620970407421000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "auto-ridehailing"
+  }
+ },
+ {
+  "trace_id": "8395327077b140babce83e61f8168ff8",
+  "span_id": "a9ecb2f2f5f14b7e",
+  "parent_span_id": "a4632ce772104328",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620969537582000,
+  "end_time_unix_nano": 1783620969537584000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Can I use my car for ride-hailing under a standard auto policy?",
+   "retrieval.documents": "[{\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Exclusions\\nRacing events, unlicensed drivers, and driving under the influence void coverage. Commercial use such as ride-hailing requires the business rider.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is not covered\\nFlood damage is not in the standard policy and needs an optional flood rider. Earthquake damage likewise requires the natural-hazards rider. Damage caused intentionally by a member of the household is always excluded.\"}, {\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Deductibles\\nPartial casco carries a 150 EUR deductible; full casco carries a 300 EUR deductible per claim. Glass repairs (not replacement) have no deductible.\"}, {\"id\": \"policy-changes.md\", \"content\": \"Policy Changes and Renewal \\u2014 Address and vehicle changes\\nA change of address must be reported within 4 weeks; it may change the premium for home and auto policies. A vehicle change requires a new insurance certificate before the vehicle may be driven.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is covered\\nThe standard home policy covers fire, storm, hail, burst pipes, theft after forced entry, and vandalism. Damage caused by gradual wear and tear is not covered.\"}]"
+  }
+ },
+ {
+  "trace_id": "8395327077b140babce83e61f8168ff8",
+  "span_id": "d05372c087cc4c81",
+  "parent_span_id": "a4632ce772104328",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620970407415000,
+  "end_time_unix_nano": 1783620970407416000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "No, using your car for ride-hailing requires a business rider, which is not included in a standard auto policy [coverage-auto.md].",
+   "gen_ai.usage.input_tokens": 319,
+   "gen_ai.usage.output_tokens": 28
+  }
+ },
+ {
+  "trace_id": "14ac7eb4ae58403ca7ece093b6f02e47",
+  "span_id": "ec26ba1fa09a4c9a",
+  "parent_span_id": null,
+  "name": "rag travel-medical-limit",
+  "start_time_unix_nano": 1783620969365177000,
+  "end_time_unix_nano": 1783620970599282000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "travel-medical-limit"
+  }
+ },
+ {
+  "trace_id": "14ac7eb4ae58403ca7ece093b6f02e47",
+  "span_id": "311e1edfbfa349a6",
+  "parent_span_id": "ec26ba1fa09a4c9a",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620969577338000,
+  "end_time_unix_nano": 1783620969577340000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Up to what amount is emergency medical treatment abroad covered?",
+   "retrieval.documents": "[{\"id\": \"coverage-travel.md\", \"content\": \"Travel Insurance Coverage \\u2014 Medical\\nEmergency medical treatment abroad is covered up to 1,000,000 EUR, including medically necessary repatriation. Routine check-ups and elective procedures are not covered.\"}, {\"id\": \"emergency-procedures.md\", \"content\": \"Emergencies \\u2014 Abroad\\nThe travel policy's assistance line organises treatment and guarantees costs to hospitals directly. Keep all receipts; reimbursement without receipts is capped at 250 EUR.\"}, {\"id\": \"coverage-travel.md\", \"content\": \"Travel Insurance Coverage \\u2014 Trip issues\\nTrip cancellation is covered up to 10,000 EUR per trip for insured reasons: serious illness, bereavement, or job loss. Missed connections due to carrier delay are compensated at up to 500 EUR.\"}, {\"id\": \"riders.md\", \"content\": \"Optional Riders \\u2014 Valuables rider\\nJewellery, art, and instruments above 5,000 EUR per item must be listed individually with an appraisal. Unlisted valuables are covered only up to 2,000 EUR in total.\"}, {\"id\": \"emergency-procedures.md\", \"content\": \"Emergencies \\u2014 Break-in\\nCall the police before touching anything; the police report number is required for the theft claim. Provisional door securing is covered as an emergency mitigation cost.\"}]"
+  }
+ },
+ {
+  "trace_id": "14ac7eb4ae58403ca7ece093b6f02e47",
+  "span_id": "9eeae3ec27d74436",
+  "parent_span_id": "ec26ba1fa09a4c9a",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620970599270000,
+  "end_time_unix_nano": 1783620970599276000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Emergency medical treatment abroad is covered up to 1,000,000 EUR, including medically necessary repatriation [coverage-travel.md].",
+   "gen_ai.usage.input_tokens": 317,
+   "gen_ai.usage.output_tokens": 28
+  }
+ },
+ {
+  "trace_id": "4df6bfc7667c43c6ba46f29c493abc2c",
+  "span_id": "0390c0d488b5455f",
+  "parent_span_id": null,
+  "name": "rag travel-cancellation",
+  "start_time_unix_nano": 1783620969395022000,
+  "end_time_unix_nano": 1783620971022977000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "travel-cancellation"
+  }
+ },
+ {
+  "trace_id": "4df6bfc7667c43c6ba46f29c493abc2c",
+  "span_id": "0159dbcb1c9b4208",
+  "parent_span_id": "0390c0d488b5455f",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620969616887000,
+  "end_time_unix_nano": 1783620969616888000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "How much trip cancellation coverage does the travel policy include?",
+   "retrieval.documents": "[{\"id\": \"coverage-travel.md\", \"content\": \"Travel Insurance Coverage \\u2014 Trip issues\\nTrip cancellation is covered up to 10,000 EUR per trip for insured reasons: serious illness, bereavement, or job loss. Missed connections due to carrier delay are compensated at up to 500 EUR.\"}, {\"id\": \"coverage-travel.md\", \"content\": \"Travel Insurance Coverage \\u2014 Duration limits\\nA single trip may last at most 90 days. The annual policy covers any number of trips within the policy year.\"}, {\"id\": \"billing-refunds.md\", \"content\": \"Refunds and Overpayments \\u2014 Cancellation refunds\\nIf a policy is cancelled mid-term, the unused premium is refunded pro rata within 14 days of the cancellation taking effect. Set-up fees are not refundable.\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Ordinary cancellation\\nA policy can be cancelled with 3 months notice to the end of the policy year. Cancellation must be in text form; a phone call alone is not sufficient.\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Extraordinary cancellation\\nAfter any settled claim, both the policyholder and the insurer may cancel with 1 month notice. A premium increase also grants the policyholder a special cancellation right for 1 month from notification.\"}]"
+  }
+ },
+ {
+  "trace_id": "4df6bfc7667c43c6ba46f29c493abc2c",
+  "span_id": "5c3c1a3f4aa042d2",
+  "parent_span_id": "0390c0d488b5455f",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620971022970000,
+  "end_time_unix_nano": 1783620971022971000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "The travel policy includes trip cancellation coverage of up to 10,000 EUR per trip for insured reasons such as serious illness, bereavement, or job loss [coverage-travel.md].",
+   "gen_ai.usage.input_tokens": 314,
+   "gen_ai.usage.output_tokens": 38
+  }
+ },
+ {
+  "trace_id": "5371a54d0f274e1792f7aa864683ea81",
+  "span_id": "ad8c9a3523374341",
+  "parent_span_id": null,
+  "name": "rag travel-trip-length",
+  "start_time_unix_nano": 1783620969578433000,
+  "end_time_unix_nano": 1783620970863741000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "travel-trip-length"
+  }
+ },
+ {
+  "trace_id": "5371a54d0f274e1792f7aa864683ea81",
+  "span_id": "a0ce3016eadd4338",
+  "parent_span_id": "ad8c9a3523374341",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620969914560000,
+  "end_time_unix_nano": 1783620969914562000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "How long can a single trip last under the annual travel policy?",
+   "retrieval.documents": "[{\"id\": \"coverage-travel.md\", \"content\": \"Travel Insurance Coverage \\u2014 Duration limits\\nA single trip may last at most 90 days. The annual policy covers any number of trips within the policy year.\"}, {\"id\": \"coverage-travel.md\", \"content\": \"Travel Insurance Coverage \\u2014 Trip issues\\nTrip cancellation is covered up to 10,000 EUR per trip for insured reasons: serious illness, bereavement, or job loss. Missed connections due to carrier delay are compensated at up to 500 EUR.\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Ordinary cancellation\\nA policy can be cancelled with 3 months notice to the end of the policy year. Cancellation must be in text form; a phone call alone is not sufficient.\"}, {\"id\": \"emergency-procedures.md\", \"content\": \"Emergencies \\u2014 Abroad\\nThe travel policy's assistance line organises treatment and guarantees costs to hospitals directly. Keep all receipts; reimbursement without receipts is capped at 250 EUR.\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Cooling-off period\\nNew policies can be revoked within 14 days of the documents arriving, with a full refund of any premium paid.\"}]"
+  }
+ },
+ {
+  "trace_id": "5371a54d0f274e1792f7aa864683ea81",
+  "span_id": "f32d7357681b45c4",
+  "parent_span_id": "ad8c9a3523374341",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620970863725000,
+  "end_time_unix_nano": 1783620970863727000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "A single trip may last at most 90 days under the annual travel policy [coverage-travel.md].",
+   "gen_ai.usage.input_tokens": 297,
+   "gen_ai.usage.output_tokens": 21
+  }
+ },
+ {
+  "trace_id": "872ab1fb284144c3854f26a22c0e1530",
+  "span_id": "a82fe7def8604df9",
+  "parent_span_id": null,
+  "name": "rag travel-missed-connection",
+  "start_time_unix_nano": 1783620969692247000,
+  "end_time_unix_nano": 1783620970794736000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "travel-missed-connection"
+  }
+ },
+ {
+  "trace_id": "872ab1fb284144c3854f26a22c0e1530",
+  "span_id": "890e17ca11ce4d08",
+  "parent_span_id": "a82fe7def8604df9",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620969953801000,
+  "end_time_unix_nano": 1783620969953803000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Am I compensated if I miss a connection because of a carrier delay?",
+   "retrieval.documents": "[{\"id\": \"coverage-travel.md\", \"content\": \"Travel Insurance Coverage \\u2014 Trip issues\\nTrip cancellation is covered up to 10,000 EUR per trip for insured reasons: serious illness, bereavement, or job loss. Missed connections due to carrier delay are compensated at up to 500 EUR.\"}, {\"id\": \"billing-refunds.md\", \"content\": \"Refunds and Overpayments \\u2014 Cancellation refunds\\nIf a policy is cancelled mid-term, the unused premium is refunded pro rata within 14 days of the cancellation taking effect. Set-up fees are not refundable.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Timelines\\nApproved payouts are transferred within 5 business days of approval. If a payout has not arrived after 10 business days, contact support with the claim reference.\"}, {\"id\": \"billing-refunds.md\", \"content\": \"Refunds and Overpayments \\u2014 No-claims bonus\\nEach claim-free year earns a 5 percent no-claims discount, up to a maximum of 30 percent. A single claim reduces the accumulated bonus by two steps.\"}, {\"id\": \"billing-payments.md\", \"content\": \"Billing and Payments \\u2014 Failed payments\\nIf a payment fails it is retried after 7 days. After two failed attempts the policy is suspended; coverage resumes once the outstanding balance is settled. Suspension does not extend the policy term.\"}]"
+  }
+ },
+ {
+  "trace_id": "872ab1fb284144c3854f26a22c0e1530",
+  "span_id": "240f49f4d0cf42ba",
+  "parent_span_id": "a82fe7def8604df9",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620970794729000,
+  "end_time_unix_nano": 1783620970794730000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Yes, missed connections due to carrier delay are compensated at up to 500 EUR [coverage-travel.md].",
+   "gen_ai.usage.input_tokens": 333,
+   "gen_ai.usage.output_tokens": 22
+  }
+ },
+ {
+  "trace_id": "804c43572b8440b880cd11105062f727",
+  "span_id": "6dd057cd40e74106",
+  "parent_span_id": null,
+  "name": "rag flood-rider-deductible",
+  "start_time_unix_nano": 1783620969692910000,
+  "end_time_unix_nano": 1783620970645673000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "flood-rider-deductible"
+  }
+ },
+ {
+  "trace_id": "804c43572b8440b880cd11105062f727",
+  "span_id": "9444844f36bd48a2",
+  "parent_span_id": "6dd057cd40e74106",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620969873751000,
+  "end_time_unix_nano": 1783620969873752000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "What is the deductible on the flood rider?",
+   "retrieval.documents": "[{\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is not covered\\nFlood damage is not in the standard policy and needs an optional flood rider. Earthquake damage likewise requires the natural-hazards rider. Damage caused intentionally by a member of the household is always excluded.\"}, {\"id\": \"riders.md\", \"content\": \"Optional Riders \\u2014 Flood rider\\nThe flood rider extends the home policy to river flooding and surface-water flooding. It carries its own 1,000 EUR deductible and a 6 month waiting period from purchase before claims are possible.\"}, {\"id\": \"glossary.md\", \"content\": \"Glossary \\u2014 Waiting period\\nThe time between purchasing coverage and the date from which claims are possible. The flood rider's waiting period is 6 months.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 Deductibles\\nThe basic tier has a 500 EUR deductible per claim. The plus tier has a 300 EUR deductible. The premium tier has a 150 EUR deductible per claim.\"}, {\"id\": \"glossary.md\", \"content\": \"Glossary \\u2014 Rider\\nAn optional extension of coverage attached to a base policy, with its own terms and sometimes its own deductible and waiting period.\"}]"
+  }
+ },
+ {
+  "trace_id": "804c43572b8440b880cd11105062f727",
+  "span_id": "d20eef7cdc9e4848",
+  "parent_span_id": "6dd057cd40e74106",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620970645660000,
+  "end_time_unix_nano": 1783620970645662000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "The deductible on the flood rider is 1,000 EUR [riders.md].",
+   "gen_ai.usage.input_tokens": 297,
+   "gen_ai.usage.output_tokens": 17
+  }
+ },
+ {
+  "trace_id": "816dcd0deb554332b9af63e016ed1242",
+  "span_id": "28c1c80a77be4c5f",
+  "parent_span_id": null,
+  "name": "rag flood-rider-waiting",
+  "start_time_unix_nano": 1783620970106165000,
+  "end_time_unix_nano": 1783620971067625000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "flood-rider-waiting"
+  }
+ },
+ {
+  "trace_id": "816dcd0deb554332b9af63e016ed1242",
+  "span_id": "2182103056b94687",
+  "parent_span_id": "28c1c80a77be4c5f",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620970302214000,
+  "end_time_unix_nano": 1783620970302215000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Is there a waiting period before the flood rider covers claims?",
+   "retrieval.documents": "[{\"id\": \"glossary.md\", \"content\": \"Glossary \\u2014 Waiting period\\nThe time between purchasing coverage and the date from which claims are possible. The flood rider's waiting period is 6 months.\"}, {\"id\": \"riders.md\", \"content\": \"Optional Riders \\u2014 Flood rider\\nThe flood rider extends the home policy to river flooding and surface-water flooding. It carries its own 1,000 EUR deductible and a 6 month waiting period from purchase before claims are possible.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is not covered\\nFlood damage is not in the standard policy and needs an optional flood rider. Earthquake damage likewise requires the natural-hazards rider. Damage caused intentionally by a member of the household is always excluded.\"}, {\"id\": \"glossary.md\", \"content\": \"Glossary \\u2014 Rider\\nAn optional extension of coverage attached to a base policy, with its own terms and sometimes its own deductible and waiting period.\"}, {\"id\": \"riders.md\", \"content\": \"Optional Riders \\u2014 Natural-hazards rider\\nCovers earthquake, landslide, and avalanche damage. Not available for properties in hazard zone 4.\"}]"
+  }
+ },
+ {
+  "trace_id": "816dcd0deb554332b9af63e016ed1242",
+  "span_id": "78ec448629cd46ec",
+  "parent_span_id": "28c1c80a77be4c5f",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620971067616000,
+  "end_time_unix_nano": 1783620971067617000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Yes, there is a waiting period of 6 months before claims are possible with the flood rider [glossary.md].",
+   "gen_ai.usage.input_tokens": 287,
+   "gen_ai.usage.output_tokens": 25
+  }
+ },
+ {
+  "trace_id": "e64fc6ffa34d437eb85b34251de45d91",
+  "span_id": "020c74190b53498c",
+  "parent_span_id": null,
+  "name": "rag valuables-unlisted",
+  "start_time_unix_nano": 1783620970216164000,
+  "end_time_unix_nano": 1783620971325549000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "valuables-unlisted"
+  }
+ },
+ {
+  "trace_id": "e64fc6ffa34d437eb85b34251de45d91",
+  "span_id": "277eba00d80441f7",
+  "parent_span_id": "020c74190b53498c",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620970406314000,
+  "end_time_unix_nano": 1783620970406315000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "How much coverage do unlisted valuables have?",
+   "retrieval.documents": "[{\"id\": \"riders.md\", \"content\": \"Optional Riders \\u2014 Valuables rider\\nJewellery, art, and instruments above 5,000 EUR per item must be listed individually with an appraisal. Unlisted valuables are covered only up to 2,000 EUR in total.\"}, {\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Deductibles\\nPartial casco carries a 150 EUR deductible; full casco carries a 300 EUR deductible per claim. Glass repairs (not replacement) have no deductible.\"}, {\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Exclusions\\nRacing events, unlicensed drivers, and driving under the influence void coverage. Commercial use such as ride-hailing requires the business rider.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is covered\\nThe standard home policy covers fire, storm, hail, burst pipes, theft after forced entry, and vandalism. Damage caused by gradual wear and tear is not covered.\"}, {\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Liability and casco\\nThird-party liability is mandatory and unlimited for personal injury. Partial casco covers theft, glass breakage, wildlife collisions, and storm damage. Full casco adds own-fault accident damage and vandalism.\"}]"
+  }
+ },
+ {
+  "trace_id": "e64fc6ffa34d437eb85b34251de45d91",
+  "span_id": "b97478eab41e4a5f",
+  "parent_span_id": "020c74190b53498c",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620971325539000,
+  "end_time_unix_nano": 1783620971325540000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Unlisted valuables are covered only up to 2,000 EUR in total [riders.md].",
+   "gen_ai.usage.input_tokens": 308,
+   "gen_ai.usage.output_tokens": 20
+  }
+ },
+ {
+  "trace_id": "e1483f3a735c432b88c25696742a70fd",
+  "span_id": "2d1eb44b4405490f",
+  "parent_span_id": null,
+  "name": "rag natural-hazards-zone",
+  "start_time_unix_nano": 1783620970407485000,
+  "end_time_unix_nano": 1783620971370880000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "natural-hazards-zone"
+  }
+ },
+ {
+  "trace_id": "e1483f3a735c432b88c25696742a70fd",
+  "span_id": "7623b739eff14d80",
+  "parent_span_id": "2d1eb44b4405490f",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620970597548000,
+  "end_time_unix_nano": 1783620970597550000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Can I buy the natural-hazards rider for a property in hazard zone 4?",
+   "retrieval.documents": "[{\"id\": \"riders.md\", \"content\": \"Optional Riders \\u2014 Natural-hazards rider\\nCovers earthquake, landslide, and avalanche damage. Not available for properties in hazard zone 4.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is not covered\\nFlood damage is not in the standard policy and needs an optional flood rider. Earthquake damage likewise requires the natural-hazards rider. Damage caused intentionally by a member of the household is always excluded.\"}, {\"id\": \"riders.md\", \"content\": \"Optional Riders \\u2014 Flood rider\\nThe flood rider extends the home policy to river flooding and surface-water flooding. It carries its own 1,000 EUR deductible and a 6 month waiting period from purchase before claims are possible.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Assessment\\nAn assessor is assigned within 3 business days of a complete submission. For property damage above 5,000 EUR an on-site inspection is mandatory.\"}, {\"id\": \"riders.md\", \"content\": \"Optional Riders \\u2014 Valuables rider\\nJewellery, art, and instruments above 5,000 EUR per item must be listed individually with an appraisal. Unlisted valuables are covered only up to 2,000 EUR in total.\"}]"
+  }
+ },
+ {
+  "trace_id": "e1483f3a735c432b88c25696742a70fd",
+  "span_id": "a62a5b64a5b740da",
+  "parent_span_id": "2d1eb44b4405490f",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620971370869000,
+  "end_time_unix_nano": 1783620971370870000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "No, the natural-hazards rider is not available for properties in hazard zone 4 [riders.md].",
+   "gen_ai.usage.input_tokens": 314,
+   "gen_ai.usage.output_tokens": 23
+  }
+ },
+ {
+  "trace_id": "058a59bc380640cba8e13727f1a3b593",
+  "span_id": "d9435cb89e874be7",
+  "parent_span_id": null,
+  "name": "rag annual-discount",
+  "start_time_unix_nano": 1783620970599401000,
+  "end_time_unix_nano": 1783620971662339000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "annual-discount"
+  }
+ },
+ {
+  "trace_id": "058a59bc380640cba8e13727f1a3b593",
+  "span_id": "24fc74297b934fec",
+  "parent_span_id": "d9435cb89e874be7",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620970792732000,
+  "end_time_unix_nano": 1783620970792734000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Is there a discount for paying the premium annually?",
+   "retrieval.documents": "[{\"id\": \"billing-payments.md\", \"content\": \"Billing and Payments \\u2014 Payment schedule\\nPremiums can be paid monthly, quarterly, or annually. Annual payment includes a 5 percent discount versus monthly instalments. Quarterly payment includes a 2 percent discount.\"}, {\"id\": \"discounts.md\", \"content\": \"Discounts and Bundles \\u2014 Bundling\\nHolding home and auto policies together earns a 10 percent bundle discount on both. Adding travel insurance to an existing bundle adds a further 5 percent on the travel premium only.\"}, {\"id\": \"billing-refunds.md\", \"content\": \"Refunds and Overpayments \\u2014 No-claims bonus\\nEach claim-free year earns a 5 percent no-claims discount, up to a maximum of 30 percent. A single claim reduces the accumulated bonus by two steps.\"}, {\"id\": \"policy-changes.md\", \"content\": \"Policy Changes and Renewal \\u2014 Renewal\\nPolicies renew automatically for one year unless cancelled with 3 months notice before the renewal date. The renewal offer, including any premium adjustment, is sent 4 months before renewal.\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Extraordinary cancellation\\nAfter any settled claim, both the policyholder and the insurer may cancel with 1 month notice. A premium increase also grants the policyholder a special cancellation right for 1 month from notification.\"}]"
+  }
+ },
+ {
+  "trace_id": "058a59bc380640cba8e13727f1a3b593",
+  "span_id": "61811171b9d94fac",
+  "parent_span_id": "d9435cb89e874be7",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620971662323000,
+  "end_time_unix_nano": 1783620971662330000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Yes, paying the premium annually includes a 5 percent discount compared to monthly installments [billing-payments.md].",
+   "gen_ai.usage.input_tokens": 321,
+   "gen_ai.usage.output_tokens": 22
+  }
+ },
+ {
+  "trace_id": "6efd400e49f14c5ea2ac4abed5b3560d",
+  "span_id": "a32446518eb24157",
+  "parent_span_id": null,
+  "name": "rag payment-failed",
+  "start_time_unix_nano": 1783620970645722000,
+  "end_time_unix_nano": 1783620971789005000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "payment-failed"
+  }
+ },
+ {
+  "trace_id": "6efd400e49f14c5ea2ac4abed5b3560d",
+  "span_id": "6ea13b09635b44c1",
+  "parent_span_id": "a32446518eb24157",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620970835646000,
+  "end_time_unix_nano": 1783620970835647000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "What happens if my premium payment fails?",
+   "retrieval.documents": "[{\"id\": \"billing-payments.md\", \"content\": \"Billing and Payments \\u2014 Failed payments\\nIf a payment fails it is retried after 7 days. After two failed attempts the policy is suspended; coverage resumes once the outstanding balance is settled. Suspension does not extend the policy term.\"}, {\"id\": \"billing-payments.md\", \"content\": \"Billing and Payments \\u2014 Payment schedule\\nPremiums can be paid monthly, quarterly, or annually. Annual payment includes a 5 percent discount versus monthly instalments. Quarterly payment includes a 2 percent discount.\"}, {\"id\": \"billing-refunds.md\", \"content\": \"Refunds and Overpayments \\u2014 Cancellation refunds\\nIf a policy is cancelled mid-term, the unused premium is refunded pro rata within 14 days of the cancellation taking effect. Set-up fees are not refundable.\"}, {\"id\": \"complaints.md\", \"content\": \"Complaints \\u2014 Ombudsman\\nIf the internal process fails, the insurance ombudsman offers free arbitration for disputes up to 100,000 EUR. Filing with the ombudsman suspends limitation periods.\"}, {\"id\": \"billing-payments.md\", \"content\": \"Billing and Payments \\u2014 Payment methods\\nSEPA direct debit, credit card, and bank transfer are accepted. Direct debit is required for the monthly schedule.\"}]"
+  }
+ },
+ {
+  "trace_id": "6efd400e49f14c5ea2ac4abed5b3560d",
+  "span_id": "e20d030e42aa4010",
+  "parent_span_id": "a32446518eb24157",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620971788914000,
+  "end_time_unix_nano": 1783620971788918000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "If your premium payment fails, it will be retried after 7 days. After two failed attempts, the policy is suspended, and coverage will resume once the outstanding balance is settled. Suspension does not extend the policy term [billing-payments.md].",
+   "gen_ai.usage.input_tokens": 302,
+   "gen_ai.usage.output_tokens": 50
+  }
+ },
+ {
+  "trace_id": "609b5384193742cd8dba0aff456fab11",
+  "span_id": "4241cd30a2be4de3",
+  "parent_span_id": null,
+  "name": "rag payment-methods",
+  "start_time_unix_nano": 1783620970836752000,
+  "end_time_unix_nano": 1783620971876139000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "payment-methods"
+  }
+ },
+ {
+  "trace_id": "609b5384193742cd8dba0aff456fab11",
+  "span_id": "138f0e22969d46cf",
+  "parent_span_id": "4241cd30a2be4de3",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620971021032000,
+  "end_time_unix_nano": 1783620971021034000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Which payment methods are accepted for premiums?",
+   "retrieval.documents": "[{\"id\": \"billing-payments.md\", \"content\": \"Billing and Payments \\u2014 Payment methods\\nSEPA direct debit, credit card, and bank transfer are accepted. Direct debit is required for the monthly schedule.\"}, {\"id\": \"billing-payments.md\", \"content\": \"Billing and Payments \\u2014 Payment schedule\\nPremiums can be paid monthly, quarterly, or annually. Annual payment includes a 5 percent discount versus monthly instalments. Quarterly payment includes a 2 percent discount.\"}, {\"id\": \"billing-payments.md\", \"content\": \"Billing and Payments \\u2014 Failed payments\\nIf a payment fails it is retried after 7 days. After two failed attempts the policy is suspended; coverage resumes once the outstanding balance is settled. Suspension does not extend the policy term.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Method and currency\\nPayouts go to the IBAN on file and are always made in euros. Payouts to non-EU accounts may incur correspondent bank fees which are deducted from the payout amount.\"}, {\"id\": \"billing-refunds.md\", \"content\": \"Refunds and Overpayments \\u2014 Overpayments\\nOverpaid amounts above 5 EUR are refunded automatically to the payment method on file. Amounts of 5 EUR or less are credited to the next invoice.\"}]"
+  }
+ },
+ {
+  "trace_id": "609b5384193742cd8dba0aff456fab11",
+  "span_id": "66d5332651d74942",
+  "parent_span_id": "4241cd30a2be4de3",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620971876124000,
+  "end_time_unix_nano": 1783620971876128000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "The accepted payment methods for premiums are SEPA direct debit, credit card, and bank transfer [billing-payments.md].",
+   "gen_ai.usage.input_tokens": 310,
+   "gen_ai.usage.output_tokens": 24
+  }
+ },
+ {
+  "trace_id": "fab965e40e8744b7a46fce025b8d6974",
+  "span_id": "c784e83c73d84e47",
+  "parent_span_id": null,
+  "name": "rag quarterly-discount",
+  "start_time_unix_nano": 1783620970863788000,
+  "end_time_unix_nano": 1783620971969593000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "quarterly-discount"
+  }
+ },
+ {
+  "trace_id": "fab965e40e8744b7a46fce025b8d6974",
+  "span_id": "f8ede30b01ae4c71",
+  "parent_span_id": "c784e83c73d84e47",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620971064870000,
+  "end_time_unix_nano": 1783620971064871000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Do I get a discount for paying quarterly?",
+   "retrieval.documents": "[{\"id\": \"billing-payments.md\", \"content\": \"Billing and Payments \\u2014 Payment schedule\\nPremiums can be paid monthly, quarterly, or annually. Annual payment includes a 5 percent discount versus monthly instalments. Quarterly payment includes a 2 percent discount.\"}, {\"id\": \"discounts.md\", \"content\": \"Discounts and Bundles \\u2014 Loyalty\\nThe no-claims bonus is described in the billing section; loyalty discounts do not stack with promotional first-year rates.\"}, {\"id\": \"billing-refunds.md\", \"content\": \"Refunds and Overpayments \\u2014 No-claims bonus\\nEach claim-free year earns a 5 percent no-claims discount, up to a maximum of 30 percent. A single claim reduces the accumulated bonus by two steps.\"}, {\"id\": \"discounts.md\", \"content\": \"Discounts and Bundles \\u2014 Bundling\\nHolding home and auto policies together earns a 10 percent bundle discount on both. Adding travel insurance to an existing bundle adds a further 5 percent on the travel premium only.\"}, {\"id\": \"billing-payments.md\", \"content\": \"Billing and Payments \\u2014 Payment methods\\nSEPA direct debit, credit card, and bank transfer are accepted. Direct debit is required for the monthly schedule.\"}]"
+  }
+ },
+ {
+  "trace_id": "fab965e40e8744b7a46fce025b8d6974",
+  "span_id": "85085648bb2447c0",
+  "parent_span_id": "c784e83c73d84e47",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620971969583000,
+  "end_time_unix_nano": 1783620971969585000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Yes, paying quarterly includes a 2 percent discount compared to monthly payments [billing-payments.md].",
+   "gen_ai.usage.input_tokens": 292,
+   "gen_ai.usage.output_tokens": 20
+  }
+ },
+ {
+  "trace_id": "a8e4b3eabba2403bb65d5afdf8062a8c",
+  "span_id": "8fa5e244b125491b",
+  "parent_span_id": null,
+  "name": "rag cancel-refund",
+  "start_time_unix_nano": 1783620971066138000,
+  "end_time_unix_nano": 1783620972423255000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "cancel-refund"
+  }
+ },
+ {
+  "trace_id": "a8e4b3eabba2403bb65d5afdf8062a8c",
+  "span_id": "111290d1cc794311",
+  "parent_span_id": "8fa5e244b125491b",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620971323582000,
+  "end_time_unix_nano": 1783620971323583000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Do I get money back if I cancel my policy mid-term?",
+   "retrieval.documents": "[{\"id\": \"billing-refunds.md\", \"content\": \"Refunds and Overpayments \\u2014 Cancellation refunds\\nIf a policy is cancelled mid-term, the unused premium is refunded pro rata within 14 days of the cancellation taking effect. Set-up fees are not refundable.\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Extraordinary cancellation\\nAfter any settled claim, both the policyholder and the insurer may cancel with 1 month notice. A premium increase also grants the policyholder a special cancellation right for 1 month from notification.\"}, {\"id\": \"billing-payments.md\", \"content\": \"Billing and Payments \\u2014 Failed payments\\nIf a payment fails it is retried after 7 days. After two failed attempts the policy is suspended; coverage resumes once the outstanding balance is settled. Suspension does not extend the policy term.\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Ordinary cancellation\\nA policy can be cancelled with 3 months notice to the end of the policy year. Cancellation must be in text form; a phone call alone is not sufficient.\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Cooling-off period\\nNew policies can be revoked within 14 days of the documents arriving, with a full refund of any premium paid.\"}]"
+  }
+ },
+ {
+  "trace_id": "a8e4b3eabba2403bb65d5afdf8062a8c",
+  "span_id": "11df2206f2174d42",
+  "parent_span_id": "8fa5e244b125491b",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620972423228000,
+  "end_time_unix_nano": 1783620972423232000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Yes, if you cancel your policy mid-term, the unused premium is refunded pro rata within 14 days of the cancellation taking effect. However, set-up fees are not refundable [billing-refunds.md].",
+   "gen_ai.usage.input_tokens": 310,
+   "gen_ai.usage.output_tokens": 41
+  }
+ },
+ {
+  "trace_id": "5ae06266b3a648dc9dc69507ad3bac9a",
+  "span_id": "35bf0185a12c4587",
+  "parent_span_id": null,
+  "name": "rag overpayment-small",
+  "start_time_unix_nano": 1783620971067746000,
+  "end_time_unix_nano": 1783620972311759000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "overpayment-small"
+  }
+ },
+ {
+  "trace_id": "5ae06266b3a648dc9dc69507ad3bac9a",
+  "span_id": "7255a99dba5640dc",
+  "parent_span_id": "35bf0185a12c4587",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620971368641000,
+  "end_time_unix_nano": 1783620971368642000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "What happens to overpayments of 5 EUR or less?",
+   "retrieval.documents": "[{\"id\": \"billing-refunds.md\", \"content\": \"Refunds and Overpayments \\u2014 Overpayments\\nOverpaid amounts above 5 EUR are refunded automatically to the payment method on file. Amounts of 5 EUR or less are credited to the next invoice.\"}, {\"id\": \"billing-refunds.md\", \"content\": \"Refunds and Overpayments \\u2014 No-claims bonus\\nEach claim-free year earns a 5 percent no-claims discount, up to a maximum of 30 percent. A single claim reduces the accumulated bonus by two steps.\"}, {\"id\": \"coverage-travel.md\", \"content\": \"Travel Insurance Coverage \\u2014 Trip issues\\nTrip cancellation is covered up to 10,000 EUR per trip for insured reasons: serious illness, bereavement, or job loss. Missed connections due to carrier delay are compensated at up to 500 EUR.\"}, {\"id\": \"billing-refunds.md\", \"content\": \"Refunds and Overpayments \\u2014 Cancellation refunds\\nIf a policy is cancelled mid-term, the unused premium is refunded pro rata within 14 days of the cancellation taking effect. Set-up fees are not refundable.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Assessment\\nAn assessor is assigned within 3 business days of a complete submission. For property damage above 5,000 EUR an on-site inspection is mandatory.\"}]"
+  }
+ },
+ {
+  "trace_id": "5ae06266b3a648dc9dc69507ad3bac9a",
+  "span_id": "6bb6b2c634b44349",
+  "parent_span_id": "35bf0185a12c4587",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620972311743000,
+  "end_time_unix_nano": 1783620972311746000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Amounts of 5 EUR or less are credited to the next invoice [billing-refunds.md].",
+   "gen_ai.usage.input_tokens": 322,
+   "gen_ai.usage.output_tokens": 19
+  }
+ },
+ {
+  "trace_id": "42a1e7e2f1ac454fa089bb00430edc82",
+  "span_id": "ff9ebe6f12e248d5",
+  "parent_span_id": null,
+  "name": "rag no-claims-bonus-max",
+  "start_time_unix_nano": 1783620971369739000,
+  "end_time_unix_nano": 1783620972561398000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "no-claims-bonus-max"
+  }
+ },
+ {
+  "trace_id": "42a1e7e2f1ac454fa089bb00430edc82",
+  "span_id": "79e3b293aa374b4f",
+  "parent_span_id": "ff9ebe6f12e248d5",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620971640706000,
+  "end_time_unix_nano": 1783620971640708000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "What is the maximum no-claims discount?",
+   "retrieval.documents": "[{\"id\": \"billing-refunds.md\", \"content\": \"Refunds and Overpayments \\u2014 No-claims bonus\\nEach claim-free year earns a 5 percent no-claims discount, up to a maximum of 30 percent. A single claim reduces the accumulated bonus by two steps.\"}, {\"id\": \"discounts.md\", \"content\": \"Discounts and Bundles \\u2014 Loyalty\\nThe no-claims bonus is described in the billing section; loyalty discounts do not stack with promotional first-year rates.\"}, {\"id\": \"discounts.md\", \"content\": \"Discounts and Bundles \\u2014 Bundling\\nHolding home and auto policies together earns a 10 percent bundle discount on both. Adding travel insurance to an existing bundle adds a further 5 percent on the travel premium only.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Partial payouts\\nFor claims still under assessment, an advance of up to 40 percent of the estimated damage can be requested for urgent repairs. The advance is settled against the final payout.\"}, {\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Deductibles\\nPartial casco carries a 150 EUR deductible; full casco carries a 300 EUR deductible per claim. Glass repairs (not replacement) have no deductible.\"}]"
+  }
+ },
+ {
+  "trace_id": "42a1e7e2f1ac454fa089bb00430edc82",
+  "span_id": "b47494745c8047cd",
+  "parent_span_id": "ff9ebe6f12e248d5",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620972561386000,
+  "end_time_unix_nano": 1783620972561388000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "The maximum no-claims discount is 30 percent, which is earned after each claim-free year up to that limit [billing-refunds.md].",
+   "gen_ai.usage.input_tokens": 301,
+   "gen_ai.usage.output_tokens": 29
+  }
+ },
+ {
+  "trace_id": "3b63f97cc0754d4abd7676e8e37022f3",
+  "span_id": "5478053bf8ed477c",
+  "parent_span_id": null,
+  "name": "rag no-claims-after-claim",
+  "start_time_unix_nano": 1783620971371090000,
+  "end_time_unix_nano": 1783620972836844000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "no-claims-after-claim"
+  }
+ },
+ {
+  "trace_id": "3b63f97cc0754d4abd7676e8e37022f3",
+  "span_id": "d934eb78845b4657",
+  "parent_span_id": "5478053bf8ed477c",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620971595459000,
+  "end_time_unix_nano": 1783620971595460000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "What happens to my no-claims bonus after a claim?",
+   "retrieval.documents": "[{\"id\": \"billing-refunds.md\", \"content\": \"Refunds and Overpayments \\u2014 No-claims bonus\\nEach claim-free year earns a 5 percent no-claims discount, up to a maximum of 30 percent. A single claim reduces the accumulated bonus by two steps.\"}, {\"id\": \"discounts.md\", \"content\": \"Discounts and Bundles \\u2014 Loyalty\\nThe no-claims bonus is described in the billing section; loyalty discounts do not stack with promotional first-year rates.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Deadlines\\nA claim must be filed within 30 days of the incident. Claims submitted after the 30 day window are rejected unless the policyholder can demonstrate that filing earlier was impossible (for example, hospitalisation abroad).\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}, {\"id\": \"data-protection.md\", \"content\": \"Data Protection \\u2014 Retention\\nClaims records are retained for 10 years after the claim is closed, then permanently deleted. Policy documents are retained for 7 years after the policy ends. Call recordings are kept for 90 days.\"}]"
+  }
+ },
+ {
+  "trace_id": "3b63f97cc0754d4abd7676e8e37022f3",
+  "span_id": "f53f917c5fae47d9",
+  "parent_span_id": "5478053bf8ed477c",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620972836828000,
+  "end_time_unix_nano": 1783620972836831000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "A single claim reduces the accumulated no-claims bonus by two steps, and each claim-free year earns a 5 percent no-claims discount, up to a maximum of 30 percent [billing-refunds.md].",
+   "gen_ai.usage.input_tokens": 351,
+   "gen_ai.usage.output_tokens": 43
+  }
+ },
+ {
+  "trace_id": "b1cec6815ad14ae8b49e5c91751d196b",
+  "span_id": "3ba4f763fd224de0",
+  "parent_span_id": null,
+  "name": "rag data-location",
+  "start_time_unix_nano": 1783620971662386000,
+  "end_time_unix_nano": 1783620972848838000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "data-location"
+  }
+ },
+ {
+  "trace_id": "b1cec6815ad14ae8b49e5c91751d196b",
+  "span_id": "7fbfea3cc87b4a32",
+  "parent_span_id": "3ba4f763fd224de0",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620971870508000,
+  "end_time_unix_nano": 1783620971870510000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Where is my personal data stored?",
+   "retrieval.documents": "[{\"id\": \"data-protection.md\", \"content\": \"Data Protection \\u2014 Storage location\\nAll customer data is stored in data centres within the European Union. No customer data is transferred outside the EU for processing.\"}, {\"id\": \"data-protection.md\", \"content\": \"Data Protection \\u2014 Your rights\\nCustomers can request a full data export or erasure of non-mandatory data via the privacy portal. Requests are fulfilled within 30 days as required by GDPR.\"}, {\"id\": \"data-protection.md\", \"content\": \"Data Protection \\u2014 Retention\\nClaims records are retained for 10 years after the claim is closed, then permanently deleted. Policy documents are retained for 7 years after the policy ends. Call recordings are kept for 90 days.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}, {\"id\": \"support-contact.md\", \"content\": \"Contacting Support \\u2014 Opening hours\\nSupport is open Monday to Friday from 8:00 to 20:00, and Saturdays from 9:00 to 14:00. Support is closed on Sundays and public holidays.\"}]"
+  }
+ },
+ {
+  "trace_id": "b1cec6815ad14ae8b49e5c91751d196b",
+  "span_id": "3058c8e57e144421",
+  "parent_span_id": "3ba4f763fd224de0",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620972848827000,
+  "end_time_unix_nano": 1783620972848828000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Your personal data is stored in data centres within the European Union, and it is not transferred outside the EU for processing [data-protection.md].",
+   "gen_ai.usage.input_tokens": 335,
+   "gen_ai.usage.output_tokens": 29
+  }
+ },
+ {
+  "trace_id": "c3c2b2648508433282c90e10f881b86d",
+  "span_id": "541f1aa52ba5417c",
+  "parent_span_id": null,
+  "name": "rag claims-retention",
+  "start_time_unix_nano": 1783620971789183000,
+  "end_time_unix_nano": 1783620972891624000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "claims-retention"
+  }
+ },
+ {
+  "trace_id": "c3c2b2648508433282c90e10f881b86d",
+  "span_id": "34b5273c1b444248",
+  "parent_span_id": "541f1aa52ba5417c",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620971961340000,
+  "end_time_unix_nano": 1783620971961341000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "How long are claims records kept?",
+   "retrieval.documents": "[{\"id\": \"data-protection.md\", \"content\": \"Data Protection \\u2014 Retention\\nClaims records are retained for 10 years after the claim is closed, then permanently deleted. Policy documents are retained for 7 years after the policy ends. Call recordings are kept for 90 days.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Deadlines\\nA claim must be filed within 30 days of the incident. Claims submitted after the 30 day window are rejected unless the policyholder can demonstrate that filing earlier was impossible (for example, hospitalisation abroad).\"}, {\"id\": \"billing-refunds.md\", \"content\": \"Refunds and Overpayments \\u2014 No-claims bonus\\nEach claim-free year earns a 5 percent no-claims discount, up to a maximum of 30 percent. A single claim reduces the accumulated bonus by two steps.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Partial payouts\\nFor claims still under assessment, an advance of up to 40 percent of the estimated damage can be requested for urgent repairs. The advance is settled against the final payout.\"}]"
+  }
+ },
+ {
+  "trace_id": "c3c2b2648508433282c90e10f881b86d",
+  "span_id": "660937e6f8064b15",
+  "parent_span_id": "541f1aa52ba5417c",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620972891605000,
+  "end_time_unix_nano": 1783620972891608000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Claims records are retained for 10 years after the claim is closed, then permanently deleted [data-protection.md].",
+   "gen_ai.usage.input_tokens": 360,
+   "gen_ai.usage.output_tokens": 23
+  }
+ },
+ {
+  "trace_id": "527b8cab5faf430c9f68034594b6b5b8",
+  "span_id": "04d0ce70aea240ef",
+  "parent_span_id": null,
+  "name": "rag call-recordings",
+  "start_time_unix_nano": 1783620971876183000,
+  "end_time_unix_nano": 1783620973192220000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "call-recordings"
+  }
+ },
+ {
+  "trace_id": "527b8cab5faf430c9f68034594b6b5b8",
+  "span_id": "a9dd064bd4cb4d56",
+  "parent_span_id": "04d0ce70aea240ef",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620972056124000,
+  "end_time_unix_nano": 1783620972056125000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "How long are call recordings kept?",
+   "retrieval.documents": "[{\"id\": \"data-protection.md\", \"content\": \"Data Protection \\u2014 Retention\\nClaims records are retained for 10 years after the claim is closed, then permanently deleted. Policy documents are retained for 7 years after the policy ends. Call recordings are kept for 90 days.\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Ordinary cancellation\\nA policy can be cancelled with 3 months notice to the end of the policy year. Cancellation must be in text form; a phone call alone is not sufficient.\"}, {\"id\": \"complaints.md\", \"content\": \"Complaints \\u2014 Internal process\\nComplaints are acknowledged within 2 business days and answered in substance within 14 days. Escalation to the complaints office is possible if the first answer is unsatisfactory.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Deadlines\\nA claim must be filed within 30 days of the incident. Claims submitted after the 30 day window are rejected unless the policyholder can demonstrate that filing earlier was impossible (for example, hospitalisation abroad).\"}]"
+  }
+ },
+ {
+  "trace_id": "527b8cab5faf430c9f68034594b6b5b8",
+  "span_id": "65a13173d3e1441f",
+  "parent_span_id": "04d0ce70aea240ef",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620973192210000,
+  "end_time_unix_nano": 1783620973192212000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Call recordings are kept for 90 days [data-protection.md].",
+   "gen_ai.usage.input_tokens": 351,
+   "gen_ai.usage.output_tokens": 14
+  }
+ },
+ {
+  "trace_id": "18d0d703f8c84fd291b8cc81d8d9dd58",
+  "span_id": "a3f05bf7b7ed49d9",
+  "parent_span_id": null,
+  "name": "rag data-export-time",
+  "start_time_unix_nano": 1783620971969642000,
+  "end_time_unix_nano": 1783620972900882000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "data-export-time"
+  }
+ },
+ {
+  "trace_id": "18d0d703f8c84fd291b8cc81d8d9dd58",
+  "span_id": "31deaa384d904327",
+  "parent_span_id": "a3f05bf7b7ed49d9",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620972158741000,
+  "end_time_unix_nano": 1783620972158742000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "How long does a data export request take to fulfil?",
+   "retrieval.documents": "[{\"id\": \"data-protection.md\", \"content\": \"Data Protection \\u2014 Your rights\\nCustomers can request a full data export or erasure of non-mandatory data via the privacy portal. Requests are fulfilled within 30 days as required by GDPR.\"}, {\"id\": \"data-protection.md\", \"content\": \"Data Protection \\u2014 Storage location\\nAll customer data is stored in data centres within the European Union. No customer data is transferred outside the EU for processing.\"}, {\"id\": \"data-protection.md\", \"content\": \"Data Protection \\u2014 Retention\\nClaims records are retained for 10 years after the claim is closed, then permanently deleted. Policy documents are retained for 7 years after the policy ends. Call recordings are kept for 90 days.\"}, {\"id\": \"policy-changes.md\", \"content\": \"Policy Changes and Renewal \\u2014 Upgrades and downgrades\\nTier upgrades take effect immediately; downgrades take effect at the next renewal date only.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}]"
+  }
+ },
+ {
+  "trace_id": "18d0d703f8c84fd291b8cc81d8d9dd58",
+  "span_id": "1f6eca54c2434741",
+  "parent_span_id": "a3f05bf7b7ed49d9",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620972900869000,
+  "end_time_unix_nano": 1783620972900871000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "A data export request is fulfilled within 30 days as required by GDPR [data-protection.md].",
+   "gen_ai.usage.input_tokens": 324,
+   "gen_ai.usage.output_tokens": 20
+  }
+ },
+ {
+  "trace_id": "7368251ed90e45b39441454ddc85e129",
+  "span_id": "fb78054c8b9749cb",
+  "parent_span_id": null,
+  "name": "rag support-hours-week",
+  "start_time_unix_nano": 1783620972311819000,
+  "end_time_unix_nano": 1783620973361813000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "support-hours-week"
+  }
+ },
+ {
+  "trace_id": "7368251ed90e45b39441454ddc85e129",
+  "span_id": "116e44b575b74c45",
+  "parent_span_id": "fb78054c8b9749cb",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620972535752000,
+  "end_time_unix_nano": 1783620972535754000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "What are the support opening hours during the week?",
+   "retrieval.documents": "[{\"id\": \"support-contact.md\", \"content\": \"Contacting Support \\u2014 Channels\\nPhone, live chat in the portal, and email (support@example-insure.eu). Median first response time on chat is under 2 minutes during opening hours.\"}, {\"id\": \"support-contact.md\", \"content\": \"Contacting Support \\u2014 Opening hours\\nSupport is open Monday to Friday from 8:00 to 20:00, and Saturdays from 9:00 to 14:00. Support is closed on Sundays and public holidays.\"}, {\"id\": \"support-contact.md\", \"content\": \"Contacting Support \\u2014 Emergency line\\nUrgent claims such as a burst pipe or a break-in can be reported 24 hours a day via the emergency line at +49 30 555 0199. The emergency line handles first aid for the damage; the formal claim must still be filed within the usual deadline.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Timelines\\nApproved payouts are transferred within 5 business days of approval. If a payout has not arrived after 10 business days, contact support with the claim reference.\"}, {\"id\": \"complaints.md\", \"content\": \"Complaints \\u2014 Internal process\\nComplaints are acknowledged within 2 business days and answered in substance within 14 days. Escalation to the complaints office is possible if the first answer is unsatisfactory.\"}]"
+  }
+ },
+ {
+  "trace_id": "7368251ed90e45b39441454ddc85e129",
+  "span_id": "b5d438880059434e",
+  "parent_span_id": "fb78054c8b9749cb",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620973361759000,
+  "end_time_unix_nano": 1783620973361763000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Support is open Monday to Friday from 8:00 to 20:00 [support-contact.md].",
+   "gen_ai.usage.input_tokens": 331,
+   "gen_ai.usage.output_tokens": 21
+  }
+ },
+ {
+  "trace_id": "e2c4b70959ca4941845a965af2212857",
+  "span_id": "ca58dce56d2c48f8",
+  "parent_span_id": null,
+  "name": "rag support-saturday",
+  "start_time_unix_nano": 1783620972423356000,
+  "end_time_unix_nano": 1783620973427445000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "support-saturday"
+  }
+ },
+ {
+  "trace_id": "e2c4b70959ca4941845a965af2212857",
+  "span_id": "332e8641680e4c67",
+  "parent_span_id": "ca58dce56d2c48f8",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620972639068000,
+  "end_time_unix_nano": 1783620972639069000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Is support available on Saturdays?",
+   "retrieval.documents": "[{\"id\": \"support-contact.md\", \"content\": \"Contacting Support \\u2014 Opening hours\\nSupport is open Monday to Friday from 8:00 to 20:00, and Saturdays from 9:00 to 14:00. Support is closed on Sundays and public holidays.\"}, {\"id\": \"support-contact.md\", \"content\": \"Contacting Support \\u2014 Channels\\nPhone, live chat in the portal, and email (support@example-insure.eu). Median first response time on chat is under 2 minutes during opening hours.\"}, {\"id\": \"support-contact.md\", \"content\": \"Contacting Support \\u2014 Emergency line\\nUrgent claims such as a burst pipe or a break-in can be reported 24 hours a day via the emergency line at +49 30 555 0199. The emergency line handles first aid for the damage; the formal claim must still be filed within the usual deadline.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Timelines\\nApproved payouts are transferred within 5 business days of approval. If a payout has not arrived after 10 business days, contact support with the claim reference.\"}, {\"id\": \"billing-payments.md\", \"content\": \"Billing and Payments \\u2014 Failed payments\\nIf a payment fails it is retried after 7 days. After two failed attempts the policy is suspended; coverage resumes once the outstanding balance is settled. Suspension does not extend the policy term.\"}]"
+  }
+ },
+ {
+  "trace_id": "e2c4b70959ca4941845a965af2212857",
+  "span_id": "e8bd7be0188b4f9d",
+  "parent_span_id": "ca58dce56d2c48f8",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620973427435000,
+  "end_time_unix_nano": 1783620973427437000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Yes, support is open on Saturdays from 9:00 to 14:00 [support-contact.md].",
+   "gen_ai.usage.input_tokens": 333,
+   "gen_ai.usage.output_tokens": 22
+  }
+ },
+ {
+  "trace_id": "7b9502796190470a97485d893eacc27b",
+  "span_id": "7522f13d48554eb3",
+  "parent_span_id": null,
+  "name": "rag burst-pipe-night",
+  "start_time_unix_nano": 1783620972561449000,
+  "end_time_unix_nano": 1783620974013696000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "burst-pipe-night"
+  }
+ },
+ {
+  "trace_id": "7b9502796190470a97485d893eacc27b",
+  "span_id": "71af983c1d004365",
+  "parent_span_id": "7522f13d48554eb3",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620972758046000,
+  "end_time_unix_nano": 1783620972758048000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "How can I report a burst pipe in the middle of the night?",
+   "retrieval.documents": "[{\"id\": \"support-contact.md\", \"content\": \"Contacting Support \\u2014 Emergency line\\nUrgent claims such as a burst pipe or a break-in can be reported 24 hours a day via the emergency line at +49 30 555 0199. The emergency line handles first aid for the damage; the formal claim must still be filed within the usual deadline.\"}, {\"id\": \"emergency-procedures.md\", \"content\": \"Emergencies \\u2014 Water damage\\nFor a burst pipe: shut off the main water valve first, then call the 24 hour emergency line. Emergency mitigation costs (a plumber stopping the leak) are covered even before the claim is formally assessed.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}, {\"id\": \"emergency-procedures.md\", \"content\": \"Emergencies \\u2014 Break-in\\nCall the police before touching anything; the police report number is required for the theft claim. Provisional door securing is covered as an emergency mitigation cost.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Deadlines\\nA claim must be filed within 30 days of the incident. Claims submitted after the 30 day window are rejected unless the policyholder can demonstrate that filing earlier was impossible (for example, hospitalisation abroad).\"}]"
+  }
+ },
+ {
+  "trace_id": "7b9502796190470a97485d893eacc27b",
+  "span_id": "759994a9a6604e1d",
+  "parent_span_id": "7522f13d48554eb3",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620974013683000,
+  "end_time_unix_nano": 1783620974013684000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "You can report a burst pipe in the middle of the night by calling the emergency line at +49 30 555 0199, which is available 24 hours a day. After reporting, you must still file a formal claim within the usual deadline [support-contact.md].",
+   "gen_ai.usage.input_tokens": 385,
+   "gen_ai.usage.output_tokens": 56
+  }
+ },
+ {
+  "trace_id": "6d8f0236a5064fa3a52ae90f6f70b105",
+  "span_id": "12f5a276df314517",
+  "parent_span_id": null,
+  "name": "rag renewal-notice",
+  "start_time_unix_nano": 1783620972836902000,
+  "end_time_unix_nano": 1783620976655878000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "renewal-notice"
+  }
+ },
+ {
+  "trace_id": "6d8f0236a5064fa3a52ae90f6f70b105",
+  "span_id": "a6139b93e04348fb",
+  "parent_span_id": "12f5a276df314517",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620973090415000,
+  "end_time_unix_nano": 1783620973090417000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "How much notice do I need to give to stop automatic renewal?",
+   "retrieval.documents": "[{\"id\": \"policy-changes.md\", \"content\": \"Policy Changes and Renewal \\u2014 Renewal\\nPolicies renew automatically for one year unless cancelled with 3 months notice before the renewal date. The renewal offer, including any premium adjustment, is sent 4 months before renewal.\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Ordinary cancellation\\nA policy can be cancelled with 3 months notice to the end of the policy year. Cancellation must be in text form; a phone call alone is not sufficient.\"}, {\"id\": \"policy-changes.md\", \"content\": \"Policy Changes and Renewal \\u2014 Upgrades and downgrades\\nTier upgrades take effect immediately; downgrades take effect at the next renewal date only.\"}, {\"id\": \"policy-changes.md\", \"content\": \"Policy Changes and Renewal \\u2014 Address and vehicle changes\\nA change of address must be reported within 4 weeks; it may change the premium for home and auto policies. A vehicle change requires a new insurance certificate before the vehicle may be driven.\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Extraordinary cancellation\\nAfter any settled claim, both the policyholder and the insurer may cancel with 1 month notice. A premium increase also grants the policyholder a special cancellation right for 1 month from notification.\"}]"
+  }
+ },
+ {
+  "trace_id": "6d8f0236a5064fa3a52ae90f6f70b105",
+  "span_id": "e5ec75788edd42e6",
+  "parent_span_id": "12f5a276df314517",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620976655842000,
+  "end_time_unix_nano": 1783620976655848000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "You need to give 3 months notice before the renewal date to stop automatic renewal of the policy [policy-changes.md].",
+   "gen_ai.usage.input_tokens": 313,
+   "gen_ai.usage.output_tokens": 25
+  }
+ },
+ {
+  "trace_id": "b3fae86d8fbe489ab275f00b06e17d37",
+  "span_id": "b0abd581312a4145",
+  "parent_span_id": null,
+  "name": "rag address-change",
+  "start_time_unix_nano": 1783620972848922000,
+  "end_time_unix_nano": 1783620973714784000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "address-change"
+  }
+ },
+ {
+  "trace_id": "b3fae86d8fbe489ab275f00b06e17d37",
+  "span_id": "d27253f3ee334709",
+  "parent_span_id": "b0abd581312a4145",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620973041265000,
+  "end_time_unix_nano": 1783620973041267000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "How soon must I report a change of address?",
+   "retrieval.documents": "[{\"id\": \"policy-changes.md\", \"content\": \"Policy Changes and Renewal \\u2014 Address and vehicle changes\\nA change of address must be reported within 4 weeks; it may change the premium for home and auto policies. A vehicle change requires a new insurance certificate before the vehicle may be driven.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Deadlines\\nA claim must be filed within 30 days of the incident. Claims submitted after the 30 day window are rejected unless the policyholder can demonstrate that filing earlier was impossible (for example, hospitalisation abroad).\"}, {\"id\": \"emergency-procedures.md\", \"content\": \"Emergencies \\u2014 Break-in\\nCall the police before touching anything; the police report number is required for the theft claim. Provisional door securing is covered as an emergency mitigation cost.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Assessment\\nAn assessor is assigned within 3 business days of a complete submission. For property damage above 5,000 EUR an on-site inspection is mandatory.\"}]"
+  }
+ },
+ {
+  "trace_id": "b3fae86d8fbe489ab275f00b06e17d37",
+  "span_id": "64ea59369aca40fc",
+  "parent_span_id": "b0abd581312a4145",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620973714771000,
+  "end_time_unix_nano": 1783620973714774000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "A change of address must be reported within 4 weeks [policy-changes.md].",
+   "gen_ai.usage.input_tokens": 352,
+   "gen_ai.usage.output_tokens": 17
+  }
+ },
+ {
+  "trace_id": "e0e6facf611848d68e76f3e3fb073f02",
+  "span_id": "8d38f02ec214441d",
+  "parent_span_id": null,
+  "name": "rag downgrade-when",
+  "start_time_unix_nano": 1783620972891698000,
+  "end_time_unix_nano": 1783620973887235000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "downgrade-when"
+  }
+ },
+ {
+  "trace_id": "e0e6facf611848d68e76f3e3fb073f02",
+  "span_id": "aa22697adf0b44ff",
+  "parent_span_id": "8d38f02ec214441d",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620973189922000,
+  "end_time_unix_nano": 1783620973189924000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "When does a tier downgrade take effect?",
+   "retrieval.documents": "[{\"id\": \"policy-changes.md\", \"content\": \"Policy Changes and Renewal \\u2014 Upgrades and downgrades\\nTier upgrades take effect immediately; downgrades take effect at the next renewal date only.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 Deductibles\\nThe basic tier has a 500 EUR deductible per claim. The plus tier has a 300 EUR deductible. The premium tier has a 150 EUR deductible per claim.\"}, {\"id\": \"billing-refunds.md\", \"content\": \"Refunds and Overpayments \\u2014 Cancellation refunds\\nIf a policy is cancelled mid-term, the unused premium is refunded pro rata within 14 days of the cancellation taking effect. Set-up fees are not refundable.\"}, {\"id\": \"policy-changes.md\", \"content\": \"Policy Changes and Renewal \\u2014 Address and vehicle changes\\nA change of address must be reported within 4 weeks; it may change the premium for home and auto policies. A vehicle change requires a new insurance certificate before the vehicle may be driven.\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Extraordinary cancellation\\nAfter any settled claim, both the policyholder and the insurer may cancel with 1 month notice. A premium increase also grants the policyholder a special cancellation right for 1 month from notification.\"}]"
+  }
+ },
+ {
+  "trace_id": "e0e6facf611848d68e76f3e3fb073f02",
+  "span_id": "f7ae4765ed1c4d5d",
+  "parent_span_id": "8d38f02ec214441d",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620973887207000,
+  "end_time_unix_nano": 1783620973887212000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "A tier downgrade takes effect at the next renewal date only [policy-changes.md].",
+   "gen_ai.usage.input_tokens": 309,
+   "gen_ai.usage.output_tokens": 17
+  }
+ },
+ {
+  "trace_id": "bd36d65f70214ab9aec4929da719b0e5",
+  "span_id": "ee7a5d3b326040a0",
+  "parent_span_id": null,
+  "name": "rag cancel-after-claim",
+  "start_time_unix_nano": 1783620972901019000,
+  "end_time_unix_nano": 1783620974034947000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "cancel-after-claim"
+  }
+ },
+ {
+  "trace_id": "bd36d65f70214ab9aec4929da719b0e5",
+  "span_id": "51c9726024cc4c95",
+  "parent_span_id": "ee7a5d3b326040a0",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620973140332000,
+  "end_time_unix_nano": 1783620973140333000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Can I cancel my policy after a settled claim?",
+   "retrieval.documents": "[{\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Extraordinary cancellation\\nAfter any settled claim, both the policyholder and the insurer may cancel with 1 month notice. A premium increase also grants the policyholder a special cancellation right for 1 month from notification.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Deadlines\\nA claim must be filed within 30 days of the incident. Claims submitted after the 30 day window are rejected unless the policyholder can demonstrate that filing earlier was impossible (for example, hospitalisation abroad).\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Cooling-off period\\nNew policies can be revoked within 14 days of the documents arriving, with a full refund of any premium paid.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Partial payouts\\nFor claims still under assessment, an advance of up to 40 percent of the estimated damage can be requested for urgent repairs. The advance is settled against the final payout.\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Ordinary cancellation\\nA policy can be cancelled with 3 months notice to the end of the policy year. Cancellation must be in text form; a phone call alone is not sufficient.\"}]"
+  }
+ },
+ {
+  "trace_id": "bd36d65f70214ab9aec4929da719b0e5",
+  "span_id": "9143e5f7e6f14498",
+  "parent_span_id": "ee7a5d3b326040a0",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620974034932000,
+  "end_time_unix_nano": 1783620974034935000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Yes, you can cancel your policy after a settled claim with 1 month notice from either the policyholder or the insurer [cancellation.md].",
+   "gen_ai.usage.input_tokens": 312,
+   "gen_ai.usage.output_tokens": 29
+  }
+ },
+ {
+  "trace_id": "934d7eac2e6f44b891f49d1bdc43dcdd",
+  "span_id": "0d059e4fe22e4a6a",
+  "parent_span_id": null,
+  "name": "rag cooling-off",
+  "start_time_unix_nano": 1783620973192369000,
+  "end_time_unix_nano": 1783620974410484000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "cooling-off"
+  }
+ },
+ {
+  "trace_id": "934d7eac2e6f44b891f49d1bdc43dcdd",
+  "span_id": "3d8b0757045e46c4",
+  "parent_span_id": "0d059e4fe22e4a6a",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620973426247000,
+  "end_time_unix_nano": 1783620973426248000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Can I revoke a brand-new policy?",
+   "retrieval.documents": "[{\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Cooling-off period\\nNew policies can be revoked within 14 days of the documents arriving, with a full refund of any premium paid.\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Ordinary cancellation\\nA policy can be cancelled with 3 months notice to the end of the policy year. Cancellation must be in text form; a phone call alone is not sufficient.\"}, {\"id\": \"policy-changes.md\", \"content\": \"Policy Changes and Renewal \\u2014 Address and vehicle changes\\nA change of address must be reported within 4 weeks; it may change the premium for home and auto policies. A vehicle change requires a new insurance certificate before the vehicle may be driven.\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Extraordinary cancellation\\nAfter any settled claim, both the policyholder and the insurer may cancel with 1 month notice. A premium increase also grants the policyholder a special cancellation right for 1 month from notification.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Deadlines\\nA claim must be filed within 30 days of the incident. Claims submitted after the 30 day window are rejected unless the policyholder can demonstrate that filing earlier was impossible (for example, hospitalisation abroad).\"}]"
+  }
+ },
+ {
+  "trace_id": "934d7eac2e6f44b891f49d1bdc43dcdd",
+  "span_id": "7264f905ccef491e",
+  "parent_span_id": "0d059e4fe22e4a6a",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620974410457000,
+  "end_time_unix_nano": 1783620974410461000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Yes, a brand-new policy can be revoked within 14 days of the documents arriving, with a full refund of any premium paid [cancellation.md].",
+   "gen_ai.usage.input_tokens": 315,
+   "gen_ai.usage.output_tokens": 31
+  }
+ },
+ {
+  "trace_id": "9986e6de8ec7487383190bd987ceba94",
+  "span_id": "8d39b8cd8df54389",
+  "parent_span_id": null,
+  "name": "rag cancel-by-phone",
+  "start_time_unix_nano": 1783620973363331000,
+  "end_time_unix_nano": 1783620974412485000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "cancel-by-phone"
+  }
+ },
+ {
+  "trace_id": "9986e6de8ec7487383190bd987ceba94",
+  "span_id": "bc1a35d03f704ce5",
+  "parent_span_id": "8d39b8cd8df54389",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620973674184000,
+  "end_time_unix_nano": 1783620973674186000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Can I cancel my policy with just a phone call?",
+   "retrieval.documents": "[{\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Ordinary cancellation\\nA policy can be cancelled with 3 months notice to the end of the policy year. Cancellation must be in text form; a phone call alone is not sufficient.\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Extraordinary cancellation\\nAfter any settled claim, both the policyholder and the insurer may cancel with 1 month notice. A premium increase also grants the policyholder a special cancellation right for 1 month from notification.\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Cooling-off period\\nNew policies can be revoked within 14 days of the documents arriving, with a full refund of any premium paid.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}, {\"id\": \"policy-changes.md\", \"content\": \"Policy Changes and Renewal \\u2014 Renewal\\nPolicies renew automatically for one year unless cancelled with 3 months notice before the renewal date. The renewal offer, including any premium adjustment, is sent 4 months before renewal.\"}]"
+  }
+ },
+ {
+  "trace_id": "9986e6de8ec7487383190bd987ceba94",
+  "span_id": "410d9eea8b804f23",
+  "parent_span_id": "8d39b8cd8df54389",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620974412475000,
+  "end_time_unix_nano": 1783620974412478000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "No, cancellation must be in text form; a phone call alone is not sufficient [cancellation.md].",
+   "gen_ai.usage.input_tokens": 338,
+   "gen_ai.usage.output_tokens": 21
+  }
+ },
+ {
+  "trace_id": "2c9ca49e408e4950b470839e5927469e",
+  "span_id": "a56a5895cc824db6",
+  "parent_span_id": null,
+  "name": "rag complaint-response",
+  "start_time_unix_nano": 1783620973427514000,
+  "end_time_unix_nano": 1783620974461719000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "complaint-response"
+  }
+ },
+ {
+  "trace_id": "2c9ca49e408e4950b470839e5927469e",
+  "span_id": "156838885f6b45a7",
+  "parent_span_id": "a56a5895cc824db6",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620973623082000,
+  "end_time_unix_nano": 1783620973623084000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "How quickly are complaints acknowledged and answered?",
+   "retrieval.documents": "[{\"id\": \"complaints.md\", \"content\": \"Complaints \\u2014 Internal process\\nComplaints are acknowledged within 2 business days and answered in substance within 14 days. Escalation to the complaints office is possible if the first answer is unsatisfactory.\"}, {\"id\": \"complaints.md\", \"content\": \"Complaints \\u2014 Regulator\\nComplaints can also be lodged with the financial supervisory authority; this does not replace the civil law route.\"}, {\"id\": \"complaints.md\", \"content\": \"Complaints \\u2014 Ombudsman\\nIf the internal process fails, the insurance ombudsman offers free arbitration for disputes up to 100,000 EUR. Filing with the ombudsman suspends limitation periods.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Timelines\\nApproved payouts are transferred within 5 business days of approval. If a payout has not arrived after 10 business days, contact support with the claim reference.\"}]"
+  }
+ },
+ {
+  "trace_id": "2c9ca49e408e4950b470839e5927469e",
+  "span_id": "172500ded9a345b7",
+  "parent_span_id": "a56a5895cc824db6",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620974461689000,
+  "end_time_unix_nano": 1783620974461694000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Complaints are acknowledged within 2 business days and answered in substance within 14 days [complaints.md].",
+   "gen_ai.usage.input_tokens": 325,
+   "gen_ai.usage.output_tokens": 22
+  }
+ },
+ {
+  "trace_id": "e49f0b9a3bbc41a29a4b0c714048f183",
+  "span_id": "4d0cf39d9dc84642",
+  "parent_span_id": null,
+  "name": "rag ombudsman-limit",
+  "start_time_unix_nano": 1783620973714832000,
+  "end_time_unix_nano": 1783620974935225000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "ombudsman-limit"
+  }
+ },
+ {
+  "trace_id": "e49f0b9a3bbc41a29a4b0c714048f183",
+  "span_id": "6f15a456053c4559",
+  "parent_span_id": "4d0cf39d9dc84642",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620973952560000,
+  "end_time_unix_nano": 1783620973952562000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Up to what dispute amount does the insurance ombudsman arbitrate?",
+   "retrieval.documents": "[{\"id\": \"complaints.md\", \"content\": \"Complaints \\u2014 Ombudsman\\nIf the internal process fails, the insurance ombudsman offers free arbitration for disputes up to 100,000 EUR. Filing with the ombudsman suspends limitation periods.\"}, {\"id\": \"coverage-travel.md\", \"content\": \"Travel Insurance Coverage \\u2014 Trip issues\\nTrip cancellation is covered up to 10,000 EUR per trip for insured reasons: serious illness, bereavement, or job loss. Missed connections due to carrier delay are compensated at up to 500 EUR.\"}, {\"id\": \"complaints.md\", \"content\": \"Complaints \\u2014 Regulator\\nComplaints can also be lodged with the financial supervisory authority; this does not replace the civil law route.\"}, {\"id\": \"claims-payouts.md\", \"content\": \"Claim Payouts \\u2014 Partial payouts\\nFor claims still under assessment, an advance of up to 40 percent of the estimated damage can be requested for urgent repairs. The advance is settled against the final payout.\"}, {\"id\": \"billing-refunds.md\", \"content\": \"Refunds and Overpayments \\u2014 No-claims bonus\\nEach claim-free year earns a 5 percent no-claims discount, up to a maximum of 30 percent. A single claim reduces the accumulated bonus by two steps.\"}]"
+  }
+ },
+ {
+  "trace_id": "e49f0b9a3bbc41a29a4b0c714048f183",
+  "span_id": "3a6e4fcafa9c407f",
+  "parent_span_id": "4d0cf39d9dc84642",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620974935196000,
+  "end_time_unix_nano": 1783620974935199000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "The insurance ombudsman offers free arbitration for disputes up to 100,000 EUR [complaints.md].",
+   "gen_ai.usage.input_tokens": 315,
+   "gen_ai.usage.output_tokens": 22
+  }
+ },
+ {
+  "trace_id": "83aabb72d5084b95833559eeb2a841da",
+  "span_id": "f47ac8c77d4e42ff",
+  "parent_span_id": null,
+  "name": "rag ombudsman-limitation",
+  "start_time_unix_nano": 1783620973887868000,
+  "end_time_unix_nano": 1783620979490283000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "ombudsman-limitation"
+  }
+ },
+ {
+  "trace_id": "83aabb72d5084b95833559eeb2a841da",
+  "span_id": "42f106cde7eb4261",
+  "parent_span_id": "f47ac8c77d4e42ff",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620974160777000,
+  "end_time_unix_nano": 1783620974160779000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Does filing with the ombudsman affect limitation periods?",
+   "retrieval.documents": "[{\"id\": \"complaints.md\", \"content\": \"Complaints \\u2014 Ombudsman\\nIf the internal process fails, the insurance ombudsman offers free arbitration for disputes up to 100,000 EUR. Filing with the ombudsman suspends limitation periods.\"}, {\"id\": \"complaints.md\", \"content\": \"Complaints \\u2014 Regulator\\nComplaints can also be lodged with the financial supervisory authority; this does not replace the civil law route.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Deadlines\\nA claim must be filed within 30 days of the incident. Claims submitted after the 30 day window are rejected unless the policyholder can demonstrate that filing earlier was impossible (for example, hospitalisation abroad).\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Assessment\\nAn assessor is assigned within 3 business days of a complete submission. For property damage above 5,000 EUR an on-site inspection is mandatory.\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Cooling-off period\\nNew policies can be revoked within 14 days of the documents arriving, with a full refund of any premium paid.\"}]"
+  }
+ },
+ {
+  "trace_id": "83aabb72d5084b95833559eeb2a841da",
+  "span_id": "cdde3528d138439c",
+  "parent_span_id": "f47ac8c77d4e42ff",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620979490250000,
+  "end_time_unix_nano": 1783620979490256000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Yes, filing with the ombudsman suspends limitation periods [complaints.md].",
+   "gen_ai.usage.input_tokens": 288,
+   "gen_ai.usage.output_tokens": 17
+  }
+ },
+ {
+  "trace_id": "175dc1b98f7c426fb539235637889aac",
+  "span_id": "afbe0e43cb7a4689",
+  "parent_span_id": null,
+  "name": "rag bundle-discount",
+  "start_time_unix_nano": 1783620974013753000,
+  "end_time_unix_nano": 1783620975220436000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "bundle-discount"
+  }
+ },
+ {
+  "trace_id": "175dc1b98f7c426fb539235637889aac",
+  "span_id": "c42e94c3b76a4c24",
+  "parent_span_id": "afbe0e43cb7a4689",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620974271865000,
+  "end_time_unix_nano": 1783620974271867000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "How much is the bundle discount for holding home and auto together?",
+   "retrieval.documents": "[{\"id\": \"discounts.md\", \"content\": \"Discounts and Bundles \\u2014 Bundling\\nHolding home and auto policies together earns a 10 percent bundle discount on both. Adding travel insurance to an existing bundle adds a further 5 percent on the travel premium only.\"}, {\"id\": \"discounts.md\", \"content\": \"Discounts and Bundles \\u2014 Safety equipment\\nCertified burglar alarms reduce the home premium by 5 percent. Garages reduce the auto premium by 5 percent; telematics participation by up to 15 percent.\"}, {\"id\": \"policy-changes.md\", \"content\": \"Policy Changes and Renewal \\u2014 Address and vehicle changes\\nA change of address must be reported within 4 weeks; it may change the premium for home and auto policies. A vehicle change requires a new insurance certificate before the vehicle may be driven.\"}, {\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Liability and casco\\nThird-party liability is mandatory and unlimited for personal injury. Partial casco covers theft, glass breakage, wildlife collisions, and storm damage. Full casco adds own-fault accident damage and vandalism.\"}, {\"id\": \"billing-payments.md\", \"content\": \"Billing and Payments \\u2014 Payment schedule\\nPremiums can be paid monthly, quarterly, or annually. Annual payment includes a 5 percent discount versus monthly instalments. Quarterly payment includes a 2 percent discount.\"}]"
+  }
+ },
+ {
+  "trace_id": "175dc1b98f7c426fb539235637889aac",
+  "span_id": "363ba4a346e04ea5",
+  "parent_span_id": "afbe0e43cb7a4689",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620975220419000,
+  "end_time_unix_nano": 1783620975220422000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "The bundle discount for holding home and auto policies together is 10 percent on both policies [discounts.md].",
+   "gen_ai.usage.input_tokens": 326,
+   "gen_ai.usage.output_tokens": 22
+  }
+ },
+ {
+  "trace_id": "d44dec34fb6f4818aef5c87c3ebc4081",
+  "span_id": "493ecfa6a1974109",
+  "parent_span_id": null,
+  "name": "rag alarm-discount",
+  "start_time_unix_nano": 1783620974034998000,
+  "end_time_unix_nano": 1783620975118727000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "alarm-discount"
+  }
+ },
+ {
+  "trace_id": "d44dec34fb6f4818aef5c87c3ebc4081",
+  "span_id": "35d0fff2ed8d435d",
+  "parent_span_id": "493ecfa6a1974109",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620974219119000,
+  "end_time_unix_nano": 1783620974219120000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Does a burglar alarm reduce my home premium?",
+   "retrieval.documents": "[{\"id\": \"discounts.md\", \"content\": \"Discounts and Bundles \\u2014 Safety equipment\\nCertified burglar alarms reduce the home premium by 5 percent. Garages reduce the auto premium by 5 percent; telematics participation by up to 15 percent.\"}, {\"id\": \"discounts.md\", \"content\": \"Discounts and Bundles \\u2014 Bundling\\nHolding home and auto policies together earns a 10 percent bundle discount on both. Adding travel insurance to an existing bundle adds a further 5 percent on the travel premium only.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 Deductibles\\nThe basic tier has a 500 EUR deductible per claim. The plus tier has a 300 EUR deductible. The premium tier has a 150 EUR deductible per claim.\"}, {\"id\": \"policy-changes.md\", \"content\": \"Policy Changes and Renewal \\u2014 Address and vehicle changes\\nA change of address must be reported within 4 weeks; it may change the premium for home and auto policies. A vehicle change requires a new insurance certificate before the vehicle may be driven.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is covered\\nThe standard home policy covers fire, storm, hail, burst pipes, theft after forced entry, and vandalism. Damage caused by gradual wear and tear is not covered.\"}]"
+  }
+ },
+ {
+  "trace_id": "d44dec34fb6f4818aef5c87c3ebc4081",
+  "span_id": "38de7a2707454bc3",
+  "parent_span_id": "493ecfa6a1974109",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620975118713000,
+  "end_time_unix_nano": 1783620975118717000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Yes, a certified burglar alarm reduces the home premium by 5 percent [discounts.md].",
+   "gen_ai.usage.input_tokens": 317,
+   "gen_ai.usage.output_tokens": 19
+  }
+ },
+ {
+  "trace_id": "d8acb6baa8874cc1b29697f81caeea41",
+  "span_id": "43cbe508dfef45ed",
+  "parent_span_id": null,
+  "name": "rag telematics-saving",
+  "start_time_unix_nano": 1783620974411363000,
+  "end_time_unix_nano": 1783620975523472000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "telematics-saving"
+  }
+ },
+ {
+  "trace_id": "d8acb6baa8874cc1b29697f81caeea41",
+  "span_id": "33d2ee63c5b14ed0",
+  "parent_span_id": "43cbe508dfef45ed",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620974634466000,
+  "end_time_unix_nano": 1783620974634468000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "How much can telematics participation save on the auto premium?",
+   "retrieval.documents": "[{\"id\": \"discounts.md\", \"content\": \"Discounts and Bundles \\u2014 Safety equipment\\nCertified burglar alarms reduce the home premium by 5 percent. Garages reduce the auto premium by 5 percent; telematics participation by up to 15 percent.\"}, {\"id\": \"discounts.md\", \"content\": \"Discounts and Bundles \\u2014 Bundling\\nHolding home and auto policies together earns a 10 percent bundle discount on both. Adding travel insurance to an existing bundle adds a further 5 percent on the travel premium only.\"}, {\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Deductibles\\nPartial casco carries a 150 EUR deductible; full casco carries a 300 EUR deductible per claim. Glass repairs (not replacement) have no deductible.\"}, {\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Exclusions\\nRacing events, unlicensed drivers, and driving under the influence void coverage. Commercial use such as ride-hailing requires the business rider.\"}, {\"id\": \"policy-changes.md\", \"content\": \"Policy Changes and Renewal \\u2014 Address and vehicle changes\\nA change of address must be reported within 4 weeks; it may change the premium for home and auto policies. A vehicle change requires a new insurance certificate before the vehicle may be driven.\"}]"
+  }
+ },
+ {
+  "trace_id": "d8acb6baa8874cc1b29697f81caeea41",
+  "span_id": "c862275fab0841ba",
+  "parent_span_id": "43cbe508dfef45ed",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620975523464000,
+  "end_time_unix_nano": 1783620975523466000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Telematics participation can save up to 15 percent on the auto premium [discounts.md].",
+   "gen_ai.usage.input_tokens": 309,
+   "gen_ai.usage.output_tokens": 19
+  }
+ },
+ {
+  "trace_id": "698cfa15215344d7b99c1e7097ac9644",
+  "span_id": "46603bf01bba46fc",
+  "parent_span_id": null,
+  "name": "rag burst-pipe-first",
+  "start_time_unix_nano": 1783620974412552000,
+  "end_time_unix_nano": 1783620975643595000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "burst-pipe-first"
+  }
+ },
+ {
+  "trace_id": "698cfa15215344d7b99c1e7097ac9644",
+  "span_id": "d8484be0c33b4af5",
+  "parent_span_id": "46603bf01bba46fc",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620974688128000,
+  "end_time_unix_nano": 1783620974688130000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "What should I do first when a pipe bursts at home?",
+   "retrieval.documents": "[{\"id\": \"support-contact.md\", \"content\": \"Contacting Support \\u2014 Emergency line\\nUrgent claims such as a burst pipe or a break-in can be reported 24 hours a day via the emergency line at +49 30 555 0199. The emergency line handles first aid for the damage; the formal claim must still be filed within the usual deadline.\"}, {\"id\": \"emergency-procedures.md\", \"content\": \"Emergencies \\u2014 Water damage\\nFor a burst pipe: shut off the main water valve first, then call the 24 hour emergency line. Emergency mitigation costs (a plumber stopping the leak) are covered even before the claim is formally assessed.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is covered\\nThe standard home policy covers fire, storm, hail, burst pipes, theft after forced entry, and vandalism. Damage caused by gradual wear and tear is not covered.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is not covered\\nFlood damage is not in the standard policy and needs an optional flood rider. Earthquake damage likewise requires the natural-hazards rider. Damage caused intentionally by a member of the household is always excluded.\"}, {\"id\": \"riders.md\", \"content\": \"Optional Riders \\u2014 Flood rider\\nThe flood rider extends the home policy to river flooding and surface-water flooding. It carries its own 1,000 EUR deductible and a 6 month waiting period from purchase before claims are possible.\"}]"
+  }
+ },
+ {
+  "trace_id": "698cfa15215344d7b99c1e7097ac9644",
+  "span_id": "a457a6f262654383",
+  "parent_span_id": "46603bf01bba46fc",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620975643573000,
+  "end_time_unix_nano": 1783620975643577000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "First, shut off the main water valve, then call the 24-hour emergency line at +49 30 555 0199 to report the burst pipe [emergency-procedures.md].",
+   "gen_ai.usage.input_tokens": 353,
+   "gen_ai.usage.output_tokens": 40
+  }
+ },
+ {
+  "trace_id": "c179379bfd7d4dbb870d279e795dfd4d",
+  "span_id": "1a0c17b9dd144121",
+  "parent_span_id": null,
+  "name": "rag break-in-police",
+  "start_time_unix_nano": 1783620974461807000,
+  "end_time_unix_nano": 1783620975626247000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "break-in-police"
+  }
+ },
+ {
+  "trace_id": "c179379bfd7d4dbb870d279e795dfd4d",
+  "span_id": "99030c1a603b47b7",
+  "parent_span_id": "1a0c17b9dd144121",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620974741777000,
+  "end_time_unix_nano": 1783620974741778000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Do I need a police report for a theft claim after a break-in?",
+   "retrieval.documents": "[{\"id\": \"emergency-procedures.md\", \"content\": \"Emergencies \\u2014 Break-in\\nCall the police before touching anything; the police report number is required for the theft claim. Provisional door securing is covered as an emergency mitigation cost.\"}, {\"id\": \"support-contact.md\", \"content\": \"Contacting Support \\u2014 Emergency line\\nUrgent claims such as a burst pipe or a break-in can be reported 24 hours a day via the emergency line at +49 30 555 0199. The emergency line handles first aid for the damage; the formal claim must still be filed within the usual deadline.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Assessment\\nAn assessor is assigned within 3 business days of a complete submission. For property damage above 5,000 EUR an on-site inspection is mandatory.\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 Deadlines\\nA claim must be filed within 30 days of the incident. Claims submitted after the 30 day window are rejected unless the policyholder can demonstrate that filing earlier was impossible (for example, hospitalisation abroad).\"}, {\"id\": \"claims-filing.md\", \"content\": \"Filing a Claim \\u2014 How to file\\nClaims can be filed in the customer portal, by email to claims@example-insure.eu, or by phone. A claim requires: the policy number, the date and place of the incident, a description of the damage, and supporting photographs where applicable. Incomplete claims are put on hold and the clock stops until the missing documents arrive.\"}]"
+  }
+ },
+ {
+  "trace_id": "c179379bfd7d4dbb870d279e795dfd4d",
+  "span_id": "3f7d9b77ff4c4ee1",
+  "parent_span_id": "1a0c17b9dd144121",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620975626231000,
+  "end_time_unix_nano": 1783620975626234000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Yes, a police report number is required for the theft claim after a break-in [emergency-procedures.md].",
+   "gen_ai.usage.input_tokens": 372,
+   "gen_ai.usage.output_tokens": 24
+  }
+ },
+ {
+  "trace_id": "6480a6ac743a496ba978b2661936aa85",
+  "span_id": "8a53fc66f37b4a0c",
+  "parent_span_id": null,
+  "name": "rag abroad-receipts",
+  "start_time_unix_nano": 1783620974935394000,
+  "end_time_unix_nano": 1783620976000211000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "abroad-receipts"
+  }
+ },
+ {
+  "trace_id": "6480a6ac743a496ba978b2661936aa85",
+  "span_id": "e6888c23b9d54d2e",
+  "parent_span_id": "8a53fc66f37b4a0c",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620975116922000,
+  "end_time_unix_nano": 1783620975116923000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "What if I have no receipts for emergency treatment abroad?",
+   "retrieval.documents": "[{\"id\": \"emergency-procedures.md\", \"content\": \"Emergencies \\u2014 Abroad\\nThe travel policy's assistance line organises treatment and guarantees costs to hospitals directly. Keep all receipts; reimbursement without receipts is capped at 250 EUR.\"}, {\"id\": \"coverage-travel.md\", \"content\": \"Travel Insurance Coverage \\u2014 Medical\\nEmergency medical treatment abroad is covered up to 1,000,000 EUR, including medically necessary repatriation. Routine check-ups and elective procedures are not covered.\"}, {\"id\": \"support-contact.md\", \"content\": \"Contacting Support \\u2014 Emergency line\\nUrgent claims such as a burst pipe or a break-in can be reported 24 hours a day via the emergency line at +49 30 555 0199. The emergency line handles first aid for the damage; the formal claim must still be filed within the usual deadline.\"}, {\"id\": \"emergency-procedures.md\", \"content\": \"Emergencies \\u2014 Break-in\\nCall the police before touching anything; the police report number is required for the theft claim. Provisional door securing is covered as an emergency mitigation cost.\"}, {\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Deductibles\\nPartial casco carries a 150 EUR deductible; full casco carries a 300 EUR deductible per claim. Glass repairs (not replacement) have no deductible.\"}]"
+  }
+ },
+ {
+  "trace_id": "6480a6ac743a496ba978b2661936aa85",
+  "span_id": "dbc7dc0796974525",
+  "parent_span_id": "8a53fc66f37b4a0c",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620976000185000,
+  "end_time_unix_nano": 1783620976000189000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Reimbursement without receipts for emergency treatment abroad is capped at 250 EUR [emergency-procedures.md].",
+   "gen_ai.usage.input_tokens": 321,
+   "gen_ai.usage.output_tokens": 22
+  }
+ },
+ {
+  "trace_id": "85b3811dff904a19b79d697ecf1e8a4c",
+  "span_id": "b285c80b3ef5413c",
+  "parent_span_id": null,
+  "name": "rag what-is-deductible",
+  "start_time_unix_nano": 1783620975118836000,
+  "end_time_unix_nano": 1783620976842373000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "what-is-deductible"
+  }
+ },
+ {
+  "trace_id": "85b3811dff904a19b79d697ecf1e8a4c",
+  "span_id": "51508839cc014242",
+  "parent_span_id": "b285c80b3ef5413c",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620975330816000,
+  "end_time_unix_nano": 1783620975330818000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "What is a deductible?",
+   "retrieval.documents": "[{\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Deductibles\\nPartial casco carries a 150 EUR deductible; full casco carries a 300 EUR deductible per claim. Glass repairs (not replacement) have no deductible.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 Deductibles\\nThe basic tier has a 500 EUR deductible per claim. The plus tier has a 300 EUR deductible. The premium tier has a 150 EUR deductible per claim.\"}, {\"id\": \"glossary.md\", \"content\": \"Glossary \\u2014 Deductible\\nThe amount the policyholder bears per claim before the insurer pays. Chosen at purchase; a higher deductible lowers the premium.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is not covered\\nFlood damage is not in the standard policy and needs an optional flood rider. Earthquake damage likewise requires the natural-hazards rider. Damage caused intentionally by a member of the household is always excluded.\"}, {\"id\": \"riders.md\", \"content\": \"Optional Riders \\u2014 Flood rider\\nThe flood rider extends the home policy to river flooding and surface-water flooding. It carries its own 1,000 EUR deductible and a 6 month waiting period from purchase before claims are possible.\"}]"
+  }
+ },
+ {
+  "trace_id": "85b3811dff904a19b79d697ecf1e8a4c",
+  "span_id": "cda2374433864267",
+  "parent_span_id": "b285c80b3ef5413c",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620976842338000,
+  "end_time_unix_nano": 1783620976842344000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "A deductible is the amount the policyholder bears per claim before the insurer pays. It is chosen at purchase, and a higher deductible typically lowers the premium [glossary.md].",
+   "gen_ai.usage.input_tokens": 302,
+   "gen_ai.usage.output_tokens": 36
+  }
+ },
+ {
+  "trace_id": "53b56e47faf4452387531fd42a14d78a",
+  "span_id": "28348fc663e14374",
+  "parent_span_id": null,
+  "name": "rag what-is-casco",
+  "start_time_unix_nano": 1783620975220492000,
+  "end_time_unix_nano": 1783620976537296000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "what-is-casco"
+  }
+ },
+ {
+  "trace_id": "53b56e47faf4452387531fd42a14d78a",
+  "span_id": "fd5641c1d29c4d39",
+  "parent_span_id": "28348fc663e14374",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620975522009000,
+  "end_time_unix_nano": 1783620975522011000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "What does casco mean?",
+   "retrieval.documents": "[{\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Liability and casco\\nThird-party liability is mandatory and unlimited for personal injury. Partial casco covers theft, glass breakage, wildlife collisions, and storm damage. Full casco adds own-fault accident damage and vandalism.\"}, {\"id\": \"glossary.md\", \"content\": \"Glossary \\u2014 Casco\\nCoverage of damage to the policyholder's own vehicle, as opposed to liability, which covers damage the policyholder causes to others.\"}, {\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Deductibles\\nPartial casco carries a 150 EUR deductible; full casco carries a 300 EUR deductible per claim. Glass repairs (not replacement) have no deductible.\"}, {\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 What is covered\\nThe standard home policy covers fire, storm, hail, burst pipes, theft after forced entry, and vandalism. Damage caused by gradual wear and tear is not covered.\"}, {\"id\": \"complaints.md\", \"content\": \"Complaints \\u2014 Regulator\\nComplaints can also be lodged with the financial supervisory authority; this does not replace the civil law route.\"}]"
+  }
+ },
+ {
+  "trace_id": "53b56e47faf4452387531fd42a14d78a",
+  "span_id": "f2cca4a118834cbb",
+  "parent_span_id": "28348fc663e14374",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620976537258000,
+  "end_time_unix_nano": 1783620976537264000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "Casco refers to coverage of damage to the policyholder's own vehicle, as opposed to liability, which covers damage the policyholder causes to others [glossary.md].",
+   "gen_ai.usage.input_tokens": 283,
+   "gen_ai.usage.output_tokens": 35
+  }
+ },
+ {
+  "trace_id": "d756fef5c4404235a7dc90a4f60d8ca1",
+  "span_id": "8414e5b721504d3a",
+  "parent_span_id": null,
+  "name": "rag deductible-home-vs-auto",
+  "start_time_unix_nano": 1783620975523597000,
+  "end_time_unix_nano": 1783620976844844000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "deductible-home-vs-auto"
+  }
+ },
+ {
+  "trace_id": "d756fef5c4404235a7dc90a4f60d8ca1",
+  "span_id": "ac406ec1fa5c466f",
+  "parent_span_id": "8414e5b721504d3a",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620975729377000,
+  "end_time_unix_nano": 1783620975729379000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "Which deductible is lower: the premium home tier or full casco on the auto policy?",
+   "retrieval.documents": "[{\"id\": \"coverage-home.md\", \"content\": \"Home Insurance Coverage \\u2014 Deductibles\\nThe basic tier has a 500 EUR deductible per claim. The plus tier has a 300 EUR deductible. The premium tier has a 150 EUR deductible per claim.\"}, {\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Deductibles\\nPartial casco carries a 150 EUR deductible; full casco carries a 300 EUR deductible per claim. Glass repairs (not replacement) have no deductible.\"}, {\"id\": \"coverage-auto.md\", \"content\": \"Auto Insurance Coverage \\u2014 Liability and casco\\nThird-party liability is mandatory and unlimited for personal injury. Partial casco covers theft, glass breakage, wildlife collisions, and storm damage. Full casco adds own-fault accident damage and vandalism.\"}, {\"id\": \"discounts.md\", \"content\": \"Discounts and Bundles \\u2014 Bundling\\nHolding home and auto policies together earns a 10 percent bundle discount on both. Adding travel insurance to an existing bundle adds a further 5 percent on the travel premium only.\"}, {\"id\": \"glossary.md\", \"content\": \"Glossary \\u2014 Casco\\nCoverage of damage to the policyholder's own vehicle, as opposed to liability, which covers damage the policyholder causes to others.\"}]"
+  }
+ },
+ {
+  "trace_id": "d756fef5c4404235a7dc90a4f60d8ca1",
+  "span_id": "0d0ed386285c4387",
+  "parent_span_id": "8414e5b721504d3a",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620976844818000,
+  "end_time_unix_nano": 1783620976844825000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "The premium home tier has a 150 EUR deductible per claim, while full casco has a 300 EUR deductible per claim. Therefore, the premium home tier has the lower deductible [coverage-home.md][coverage-auto.md].",
+   "gen_ai.usage.input_tokens": 311,
+   "gen_ai.usage.output_tokens": 44
+  }
+ },
+ {
+  "trace_id": "cef5287e6f684d278c946e3376688868",
+  "span_id": "4174ee7a31c243de",
+  "parent_span_id": null,
+  "name": "rag suspend-vs-cancel",
+  "start_time_unix_nano": 1783620975626308000,
+  "end_time_unix_nano": 1783620977033375000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "spanscore.case.id": "suspend-vs-cancel"
+  }
+ },
+ {
+  "trace_id": "cef5287e6f684d278c946e3376688868",
+  "span_id": "1d19dd5d77d3470a",
+  "parent_span_id": "4174ee7a31c243de",
+  "name": "retrieval",
+  "start_time_unix_nano": 1783620975825931000,
+  "end_time_unix_nano": 1783620975825933000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "retrieval",
+   "retrieval.query": "If I stop paying, is my policy cancelled immediately?",
+   "retrieval.documents": "[{\"id\": \"billing-refunds.md\", \"content\": \"Refunds and Overpayments \\u2014 Cancellation refunds\\nIf a policy is cancelled mid-term, the unused premium is refunded pro rata within 14 days of the cancellation taking effect. Set-up fees are not refundable.\"}, {\"id\": \"billing-payments.md\", \"content\": \"Billing and Payments \\u2014 Failed payments\\nIf a payment fails it is retried after 7 days. After two failed attempts the policy is suspended; coverage resumes once the outstanding balance is settled. Suspension does not extend the policy term.\"}, {\"id\": \"cancellation.md\", \"content\": \"Cancelling a Policy \\u2014 Ordinary cancellation\\nA policy can be cancelled with 3 months notice to the end of the policy year. Cancellation must be in text form; a phone call alone is not sufficient.\"}, {\"id\": \"policy-changes.md\", \"content\": \"Policy Changes and Renewal \\u2014 Upgrades and downgrades\\nTier upgrades take effect immediately; downgrades take effect at the next renewal date only.\"}, {\"id\": \"policy-changes.md\", \"content\": \"Policy Changes and Renewal \\u2014 Renewal\\nPolicies renew automatically for one year unless cancelled with 3 months notice before the renewal date. The renewal offer, including any premium adjustment, is sent 4 months before renewal.\"}]"
+  }
+ },
+ {
+  "trace_id": "cef5287e6f684d278c946e3376688868",
+  "span_id": "086675e7f4c94fca",
+  "parent_span_id": "4174ee7a31c243de",
+  "name": "chat gpt-4o-mini",
+  "start_time_unix_nano": 1783620977033338000,
+  "end_time_unix_nano": 1783620977033345000,
+  "status": "OK",
+  "status_message": null,
+  "attributes": {
+   "gen_ai.operation.name": "chat",
+   "gen_ai.request.model": "gpt-4o-mini",
+   "gen_ai.completion": "No, if a payment fails, it is retried after 7 days, and after two failed attempts, the policy is suspended, not immediately cancelled. Coverage resumes once the outstanding balance is settled, and suspension does not extend the policy term [billing-payments.md].",
+   "gen_ai.usage.input_tokens": 305,
+   "gen_ai.usage.output_tokens": 54
+  }
+ }
+]

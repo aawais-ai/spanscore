@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\":5,\"reasoning\":\"The CANDIDATE accurately reflects the definition of a deductible as stated in the REFERENCE and does not contain any contradictions.\"}"
+}

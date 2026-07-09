@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\n  \"claims\": 1,\n  \"unsupported\": 1,\n  \"score\": 0,\n  \"reasoning\": \"The context does not specify the details required for filing a claim.\"\n}"
+}

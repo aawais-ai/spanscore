@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\":2,\"reasoning\":\"The candidate touches on the topic of missing documents but incorrectly states that the claim will be processed instead of being put on hold.\"}"
+}

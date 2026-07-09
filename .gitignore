@@ -13,3 +13,4 @@ htmlcov/
 .DS_Store
 results.json
 report.html
+evals/enterprise-rag/.cache/

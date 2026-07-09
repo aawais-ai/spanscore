@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\":5,\"reasoning\":\"The CANDIDATE accurately reflects the REFERENCE by stating that a business rider is required for ride-hailing, with no contradictions.\"}"
+}

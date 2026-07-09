@@ -56,7 +56,9 @@ dataset = Dataset(
         Case(
             id="warranty-claim-requirements",
             query="What do I need to make a warranty claim?",
-            reference_answer="A warranty claim needs the original receipt and a defect description.",
+            reference_answer=(
+                "A warranty claim needs the original receipt and a defect description."
+            ),
             relevant_doc_ids=["warranty-claim"],
             metadata={"gold_facts": ["original receipt"]},
         ),

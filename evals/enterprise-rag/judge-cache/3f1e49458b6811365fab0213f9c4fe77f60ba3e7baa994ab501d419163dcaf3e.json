@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\":4, \"reasoning\": \"The CANDIDATE correctly states that the payment is retried after 7 days but omits the detail about the policy being suspended after two failed attempts.\"}"
+}

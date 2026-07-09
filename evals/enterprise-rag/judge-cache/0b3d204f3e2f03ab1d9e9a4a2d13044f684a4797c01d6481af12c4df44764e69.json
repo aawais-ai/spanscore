@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\": 5, \"reasoning\": \"The CANDIDATE accurately conveys that a burst pipe can be reported 24 hours a day via the emergency line and includes the additional relevant detail of shutting off the main water valve.\"}"
+}

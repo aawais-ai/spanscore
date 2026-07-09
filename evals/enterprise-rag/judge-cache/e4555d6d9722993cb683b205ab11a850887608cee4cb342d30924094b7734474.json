@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\":5,\"reasoning\":\"The CANDIDATE answer fully matches the REFERENCE by stating that theft after forced entry is covered, with no contradictions.\"}"
+}

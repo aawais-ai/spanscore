@@ -1,0 +1,4 @@
+{
+  "model": "openai:gpt-4o-mini",
+  "completion": "{\"score\": 5, \"reasoning\": \"The CANDIDATE answer fully matches the REFERENCE without any contradictions or omissions.\"}"
+}
