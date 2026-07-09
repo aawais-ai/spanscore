@@ -157,11 +157,12 @@ you change prompts or cases, at which point only the new calls hit the API.
 
 ## Status
 
-`0.x` — the API may move. Built and dogfooded against
-[enterprise-rag](https://github.com/aawais-ai/enterprise-rag) and
-[sales-research-agent](https://github.com/aawais-ai/sales-research-agent);
-the write-up of that measurement (including calibrating the judge against
-human labels): [*I measured my RAG system before believing it*](https://a-awais.com/writing/measure-rag-before-believing-it).
+`0.x` — the API may move. Dogfooded on a fully reproducible RAG measurement
+(committed traces, judge cache, and human labels in [`evals/enterprise-rag/`](evals/enterprise-rag));
+the write-up, including calibrating the judge against human labels:
+[*I measured my RAG system before believing it*](https://a-awais.com/writing/measure-rag-before-believing-it).
+Trajectory dogfooding on [sales-research-agent](https://github.com/aawais-ai/sales-research-agent)
+is next.
 
 ## License
 
