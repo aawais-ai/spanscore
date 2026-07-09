@@ -1,5 +1,9 @@
 # spanscore
 
+[![ci](https://github.com/aawais-ai/spanscore/actions/workflows/ci.yml/badge.svg)](https://github.com/aawais-ai/spanscore/actions/workflows/ci.yml)
+[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![python](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-blue)](pyproject.toml)
+
 **Score AI agents and RAG pipelines from their OpenTelemetry traces.**
 
 Retrieval metrics, trajectory/tool-call evaluation, calibrated LLM-as-judge, a
@@ -157,7 +161,7 @@ you change prompts or cases, at which point only the new calls hit the API.
 [enterprise-rag](https://github.com/aawais-ai/enterprise-rag) and
 [sales-research-agent](https://github.com/aawais-ai/sales-research-agent);
 the write-up of that measurement (including calibrating the judge against
-human labels) is on [a-awais.com](https://a-awais.com).
+human labels): [*I measured my RAG system before believing it*](https://a-awais.com/writing/measure-rag-before-believing-it).
 
 ## License
 
