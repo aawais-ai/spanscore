@@ -1,0 +1,352 @@
+{
+  "dataset": "handbook",
+  "system": "handbook",
+  "created_at": "2026-07-09T18:05:46.725137Z",
+  "metadata": {},
+  "results": [
+    {
+      "case_id": "returns-window",
+      "trace_id": "338da0b60886419ca817db89d68fbcfc",
+      "scores": [
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "ndcg@3",
+          "value": 0.6309297535714575,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "shipping-eu-days",
+      "trace_id": "489899829c3b4fefb51449224ddc18c0",
+      "scores": [
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "ndcg@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "shipping-international",
+      "trace_id": "12d55a1093c54c66bafe36ef0df73387",
+      "scores": [
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "ndcg@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "warranty-length",
+      "trace_id": "a82bda4c022a488db26061191ceee279",
+      "scores": [
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "ndcg@3",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 0.3333333333333333,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "warranty-claim-requirements",
+      "trace_id": "e7099d2b8b1a467c9cf2620a37d90ff8",
+      "scores": [
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "ndcg@3",
+          "value": 0.6309297535714575,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "payment-methods",
+      "trace_id": "207886e392f645f3a729ff7425b64454",
+      "scores": [
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "ndcg@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "cancel-order",
+      "trace_id": "5feb7376676e40ecb882679245cd29a0",
+      "scores": [
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "ndcg@3",
+          "value": 0.6309297535714575,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 0.5,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "case_id": "gift-card-validity",
+      "trace_id": "a4b2d36dd011441db619c3fcd918cc76",
+      "scores": [
+        {
+          "metric": "recall@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "ndcg@3",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "mrr",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "retrieved": 3,
+            "gold": 1
+          }
+        },
+        {
+          "metric": "context_sufficiency",
+          "value": 1.0,
+          "reason": null,
+          "details": {
+            "facts": 1,
+            "found": 1
+          }
+        }
+      ],
+      "error": null
+    }
+  ]
+}

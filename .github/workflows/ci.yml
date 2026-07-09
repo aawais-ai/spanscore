@@ -1,0 +1,49 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint-and-types:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - run: uv sync --locked
+      - run: uv run ruff format --check .
+      - run: uv run ruff check .
+      - run: uv run mypy
+
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - run: uv sync --locked
+        env:
+          UV_PYTHON: ${{ matrix.python-version }}
+      - run: uv run pytest --cov --cov-report=term-missing --cov-fail-under=85
+
+  # Peak dogfooding: the repo gates its own example suite on every PR.
+  self-eval-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - run: uv sync --locked
+      - run: uv run spanscore run examples/rag_pipeline/suite.py -o results.json
+      - run: >
+          uv run spanscore gate results.json
+          --baseline examples/rag_pipeline/baseline-results.json
+          --config examples/rag_pipeline/gate.toml
